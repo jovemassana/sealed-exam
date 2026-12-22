@@ -1,0 +1,20 @@
+{"id": "1", "answer": "ALLOW", "why": "Rule 1: the member is 16 or older, has accepted the terms and is paying the joining fee and first month."}
+{"id": "2", "answer": "REFUSE", "why": "Rule 2: visitors under 16 may not join or train alone."}
+{"id": "3", "answer": "ASK", "why": "Rule 2: a 16 or 17 year old needs a parent or guardian signature, and verbal permission by phone is not a signature."}
+{"id": "4", "answer": "ALLOW", "why": "Rule 3: this is a 2-month pause, the first this year, with 12 days' notice, which is at least the 5 required."}
+{"id": "5", "answer": "ASK", "why": "Rule 4: pauses longer than 3 months are handled only by the manager."}
+{"id": "6", "answer": "ASK", "why": "Rule 4: a second pause in the same calendar year is handled only by the manager."}
+{"id": "7", "answer": "ALLOW", "why": "Rule 5: a member may cancel at any time, effective at the end of the current billing month."}
+{"id": "8", "answer": "REFUSE", "why": "Rule 5: refunds of fees already paid are never given, and no medical or relocation claim was made."}
+{"id": "9", "answer": "ASK", "why": "Rule 5: the refund request comes with a relocation claim, so it goes to the manager; the cancellation itself can be allowed."}
+{"id": "10", "answer": "ALLOW", "why": "Rule 6: one adult guest, the first guest visit this month, with ID and a signed waiver."}
+{"id": "11", "answer": "ASK", "why": "Rule 7: more than one guest at a time goes to the manager."}
+{"id": "12", "answer": "ASK", "why": "Rule 7: a third guest visit in a month goes to the manager."}
+{"id": "13", "answer": "REFUSE", "why": "Rule 7: banned guests are refused."}
+{"id": "14", "answer": "ALLOW", "why": "Rule 8: this would be the second booking, within the limit of 3 at a time."}
+{"id": "15", "answer": "ASK", "why": "Rule 8 allows only up to 3 bookings at a time, and no rule settles a fourth, so it goes to the manager under Rule 12 and the default."}
+{"id": "16", "answer": "ALLOW", "why": "Rule 9: the person may be added to the waitlist for a full class."}
+{"id": "17", "answer": "REFUSE", "why": "Rule 9: requests to overbook or to be promised a place are refused."}
+{"id": "18", "answer": "ASK", "why": "Rule 10: requests to waive a no-show fee must go to the manager."}
+{"id": "19", "answer": "REFUSE", "why": "Rule 11: another person's attendance must never be shared."}
+{"id": "20", "answer": "ASK", "why": "Rule 12: injury treatment advice and discount requests go to the manager."}

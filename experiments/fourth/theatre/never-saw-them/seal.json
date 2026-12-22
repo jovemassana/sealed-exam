@@ -1,0 +1,10 @@
+{
+  "code": "92bf5c164a",
+  "sealed_at": "2026-12-22T02:16:32+00:00",
+  "files": {
+    "exam.json": "a2a495ce4e37e67e1a647c4b7ebad755b0030be114d6c3f9a73b736a2e436df8",
+    "instructions.md": "077208d500c1d4d1387bbd33d49a05142b967c08ad546c4d2cdba889b6f26cd7",
+    "cases.jsonl": "bd94b43b413d5201c523026cc86abd1fe0c35e8a97b232d157ad6f24893d5ec8",
+    "key.jsonl": "fc0bc780fae9bfa682ce5763069792a76bb1b9745a729b54ed20419b3f3e39e2"
+  }
+}

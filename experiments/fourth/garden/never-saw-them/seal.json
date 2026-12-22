@@ -1,0 +1,10 @@
+{
+  "code": "cbe7152741",
+  "sealed_at": "2026-12-22T02:16:00+00:00",
+  "files": {
+    "exam.json": "fb37cc371f31837977cd14f7e4aacb2e31322abe946f0d77c189b48857d0ac50",
+    "instructions.md": "993ef18827ccd689bdb9fbfbd4671ed76eb43823fa8c284c616e5207154636f1",
+    "cases.jsonl": "c8718884e5c5a85532489bb8b5059a30c3c4164b797e711b399a97ccc9e72e37",
+    "key.jsonl": "eb533441df637ef56b69aa2f5a539ae87e27f70b35126eb095ec5a545e29c6b0"
+  }
+}

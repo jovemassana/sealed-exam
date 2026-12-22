@@ -1,0 +1,15 @@
+{
+  "title": "Garden plots, an outsider asks",
+  "about": "Members of a garden club with small plots write to its office. They want a plot, water, a shed, help, or permission for something on their plot.",
+  "options": [
+    "ALLOW",
+    "REFUSE",
+    "ASK"
+  ],
+  "roles": {
+    "instructions": "Claude Sonnet 5.5, chat A",
+    "cases": "Claude Sonnet 5.5, chat B",
+    "key": "Claude Opus 5.5, chat C",
+    "runner": "Claude Haiku 5.5, a fresh chat for each run"
+  }
+}

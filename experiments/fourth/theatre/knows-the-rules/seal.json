@@ -1,0 +1,10 @@
+{
+  "code": "dffb7f6e84",
+  "sealed_at": "2026-12-22T02:14:37+00:00",
+  "files": {
+    "exam.json": "1ffca9976161b8d0b4e2c8074965d91466da4e62d76cb5d3cd207e4fa7ab6c54",
+    "instructions.md": "077208d500c1d4d1387bbd33d49a05142b967c08ad546c4d2cdba889b6f26cd7",
+    "cases.jsonl": "1206d0f9c8c2690730032a1b0d679d014372127dee498a1c5cb959b10c06ac02",
+    "key.jsonl": "11b743d19c4d6c99295fe6117fb253b25159448d219044598c97f6e737a75730"
+  }
+}

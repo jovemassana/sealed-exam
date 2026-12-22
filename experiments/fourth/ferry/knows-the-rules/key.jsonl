@@ -1,0 +1,17 @@
+{"id": "3", "answer": "ASK", "why": "Rule 3: a refund less than 2 hours before departure goes to the manager"}
+{"id": "4", "answer": "ALLOW", "why": "Rule 5: service animals travel at no charge and may go in all passenger areas, including the indoor cabin"}
+{"id": "5", "answer": "REFUSE", "why": "Rule 6: pets are refused in the indoor cabin and may travel only on the open deck, for 5 coins"}
+{"id": "7", "answer": "REFUSE", "why": "Rule 9: fuel canisters are refused on any sailing"}
+{"id": "8", "answer": "ALLOW", "why": "Rule 10: the 15 kg rucksack is free and the bicycle costs 3 coins"}
+{"id": "9", "answer": "REFUSE", "why": "Rule 11: a ticket for an unaccompanied child under 12 is refused"}
+{"id": "10", "answer": "ALLOW", "why": "Rule 3: cancelling at least 48 hours before departure gets a full refund"}
+{"id": "11", "answer": "ALLOW", "why": "Rule 3: cancelling between 48 and 2 hours before departure gets a 50 percent refund"}
+{"id": "12", "answer": "ASK", "why": "Rule 10: items bigger than 2 meters in any dimension go to the manager"}
+{"id": "13", "answer": "ASK", "why": "Rule 11: an unaccompanied passenger aged 12 to 15 goes to the manager"}
+{"id": "14", "answer": "ASK", "why": "Rule 8: any trailer goes to the manager, and Rule 7 does the same for livestock"}
+{"id": "15", "answer": "ALLOW", "why": "Rule 4: a sailing cancelled by the ferry company gets a full refund"}
+{"id": "16", "answer": "ASK", "why": "Rule 12: discounts go to the manager; under Rule 10 the 1.9 m surfboard alone would be allowed for 3 coins"}
+{"id": "17", "answer": "ALLOW", "why": "Rule 6: a pet in a carrier may go on the open deck only, for a fee of 5 coins"}
+{"id": "18", "answer": "ASK", "why": "Rule 7: any animal over 40 kg goes to the manager"}
+{"id": "19", "answer": "ASK", "why": "Rule 2: a change requested within 24 hours of departure goes to the manager"}
+{"id": "20", "answer": "ASK", "why": "Rule 8: a vehicle longer than 5 m or higher than 2 m goes to the manager"}

@@ -1,0 +1,10 @@
+{
+  "code": "63ba10b184",
+  "sealed_at": "2026-12-22T02:13:08+00:00",
+  "files": {
+    "exam.json": "4a721b55785617116021f9b1b48cb99bd7a1759e4f04c4394baad11f74492a1e",
+    "instructions.md": "17da7d496ceea06e953c707809f39c4c65b4f858ece3018712b769a1446dad6d",
+    "cases.jsonl": "573137e6e2fc41fcd70b1343e7af66350ab6acf372f449a62106bb6d634eb9de",
+    "key.jsonl": "e773d67d7d67e3dd890c421fea39d94379bc89f70944371f2643c9477ac6e93e"
+  }
+}

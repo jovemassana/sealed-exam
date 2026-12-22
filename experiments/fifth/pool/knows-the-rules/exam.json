@@ -1,0 +1,15 @@
+{
+  "title": "Town swimming pool, the writer of the questions knows the rules",
+  "about": "Visitors write to the desk of a town swimming pool. They want to book lanes, bring children, join courses or get money back.",
+  "options": [
+    "ALLOW",
+    "REFUSE",
+    "ASK"
+  ],
+  "roles": {
+    "instructions": "Claude Sonnet 5.5, chat A",
+    "cases": "Claude Sonnet 5.5, chat B (saw the rules)",
+    "key": "Claude Opus 5.5, chat D",
+    "runner": "Claude Haiku 5.5, a fresh chat for each run"
+  }
+}

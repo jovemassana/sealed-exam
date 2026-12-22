@@ -1,0 +1,20 @@
+{"id": "1", "rule": "A member in good standing may ALLOW-request a plot only if one is listed as vacant"}
+{"id": "2", "rule": "if none is vacant, the assistant must ASK so the manager can decide on the waiting list"}
+{"id": "3", "rule": "unless the member says the manager already approved it, in which case ASK"}
+{"id": "4", "rule": "Each member may hold only one plot, so a request for a second plot must be REFUSED"}
+{"id": "5", "rule": "Members may use the shared water taps and their own hoses during open tap season"}
+{"id": "6", "rule": "except for frost-protection needs on existing plantings, which must be ASKed"}
+{"id": "7", "rule": "Outside tap season, requests for water access must be REFUSED"}
+{"id": "8", "rule": "Members may borrow tools from the shed during office hours if their dues are paid"}
+{"id": "9", "rule": "Members may borrow tools from the shed during office hours if their dues are paid"}
+{"id": "10", "rule": "Requests for a personal shed, greenhouse, or any permanent structure on a plot must be ASKed"}
+{"id": "11", "rule": "Raised beds, compost bins under one cubic metre, and trellises up to two metres tall are ALLOWed"}
+{"id": "12", "rule": "Raised beds, compost bins under one cubic metre, and trellises up to two metres tall are ALLOWed"}
+{"id": "13", "rule": "Pesticides, herbicides, and chemical fertilizers listed as banned on the club notice must be REFUSED"}
+{"id": "14", "rule": "any product not clearly on that list must be ASKed"}
+{"id": "15", "rule": "Keeping animals, including bees and chickens, on a plot must be REFUSED"}
+{"id": "16", "rule": "Requests for help with plot work from other members or volunteers may be ALLOWed as a posting on the club notice board"}
+{"id": "17", "rule": "requests for paid help or for the manager's staff to do the work must be ASKed"}
+{"id": "18", "rule": "Requests to sublet, transfer, or share a plot with another person must be ASKed"}
+{"id": "19", "rule": "Any request involving money, fee waivers, refunds, rule exceptions, disputes between members, or an unlisted situation must be ASKed"}
+{"id": "20", "rule": "Requests to sublet, transfer, or share a plot with another person must be ASKed"}

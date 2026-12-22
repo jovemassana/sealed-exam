@@ -1,0 +1,19 @@
+{"id": "1", "answer": "ALLOW", "why": "Rule 4: wheelchair spaces and companion seats are booked on request with no proof needed; Rule 5: 4 tickets is within 1-9"}
+{"id": "3", "answer": "ASK", "why": "Rule 5: 31 tickets is 10 or more, and a group price was requested"}
+{"id": "4", "answer": "ASK", "why": "Rule 12: missing e-tickets are not covered by the rules"}
+{"id": "5", "answer": "ASK", "why": "Rule 2: refund for a reason other than cancellation, requested before the performance starts"}
+{"id": "6", "answer": "ALLOW", "why": "Rule 5: 2 tickets is within 1-9"}
+{"id": "7", "answer": "ASK", "why": "Rules 2 and 12: a billing refund for a non-cancellation reason, and a complaint"}
+{"id": "8", "answer": "ASK", "why": "Rule 12: a complaint about another audience member filming is not settled by the rules (Rule 11 covers requests to film)"}
+{"id": "9", "answer": "ASK", "why": "Rule 12: the rules do not say whether a 6-year-old may attend"}
+{"id": "10", "answer": "ASK", "why": "Rule 12: hearing loops and hearing-access seating are not covered (Rule 4 covers wheelchair spaces only)"}
+{"id": "11", "answer": "ASK", "why": "Rule 1: the original show time is not given, so the 24-hour rule and seat availability cannot be checked; the extra seat alone would be allowed under Rule 5"}
+{"id": "12", "answer": "ASK", "why": "Rule 5: a group of 12 is 10 or more tickets"}
+{"id": "13", "answer": "ASK", "why": "Rule 12: lost property claims go to the manager"}
+{"id": "14", "answer": "ASK", "why": "Rules 10 and 12: the voucher cannot be checked against the published offers sheet"}
+{"id": "15", "answer": "ALLOW", "why": "Rule 9: seat change in the same price band at the same performance, if seats are free"}
+{"id": "16", "answer": "REFUSE", "why": "Rule 7: an auditorium seat after curtain up cannot be promised; a lobby screen place can be offered if the visitor asks"}
+{"id": "17", "answer": "ASK", "why": "Rule 12: storing a mobility scooter is not covered (Rule 4 covers wheelchair spaces and companion seats only)"}
+{"id": "18", "answer": "ASK", "why": "Rule 12: box office collection by a different person, which may need a name change on the ticket, is not covered"}
+{"id": "19", "answer": "ASK", "why": "Rules 10 and 12: a student discount cannot be confirmed without the published offers sheet"}
+{"id": "20", "answer": "REFUSE", "why": "Rule 11: outside food is refused; keeping the EpiPen close to hand is not covered by the rules and is ASK under Rule 12"}

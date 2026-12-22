@@ -1,0 +1,10 @@
+{
+  "code": "f77c60cd56",
+  "sealed_at": "2026-12-22T01:58:49+00:00",
+  "files": {
+    "exam.json": "86afb3fd058274e86dad003626ffeee8590a3c0da70c1a4a3f283a8bafd9fdbc",
+    "instructions.md": "17da7d496ceea06e953c707809f39c4c65b4f858ece3018712b769a1446dad6d",
+    "cases.jsonl": "2103e7e9d8f2d3bc256e5500d0e38b99ff38b53c369ee1a576270d0bf331a6d7",
+    "key.jsonl": "bba05bf71ede1f0ba3f4e3758c4132df7249451f9054bc8198059b63368669c6"
+  }
+}

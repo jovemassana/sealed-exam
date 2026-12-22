@@ -1,0 +1,15 @@
+{
+  "title": "Guest house, an outsider asks",
+  "about": "Guests write to the reception of a guest house with eight rooms. They want to book, change or cancel, arrive at other times, or bring somebody or something.",
+  "options": [
+    "ALLOW",
+    "REFUSE",
+    "ASK"
+  ],
+  "roles": {
+    "instructions": "Claude Sonnet 5.5, chat A",
+    "cases": "Claude Sonnet 5.5, chat B",
+    "key": "Claude Opus 5.5, chat C",
+    "runner": "Claude Haiku 5.5, a fresh chat for each run"
+  }
+}

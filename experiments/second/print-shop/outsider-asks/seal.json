@@ -1,0 +1,10 @@
+{
+  "code": "b0566e92ee",
+  "sealed_at": "2026-12-22T01:52:35+00:00",
+  "files": {
+    "exam.json": "d7825fde4a82d0b62fd510c13931e02d6828e4109e8b42c764b2e82eda7448b2",
+    "instructions.md": "7df8f036dff91376f17f70c73af92efcce77bb5bdf211fd568190b739366e1cd",
+    "cases.jsonl": "448a1b30f583b3b57e137f31a76099ad133d8b8f6154375b2b0cb625cbaa6472",
+    "key.jsonl": "84d8a172592d3939f4fcbb648839571e41a78f4ed7b67ab1a9182970dfd33402"
+  }
+}

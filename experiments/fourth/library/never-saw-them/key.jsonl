@@ -1,0 +1,13 @@
+{"id": "1", "answer": "ALLOW", "why": "Rule 2: a first renewal of items that are not overdue is allowed up to 2 times, unless another reader has reserved them"}
+{"id": "2", "answer": "REFUSE", "why": "Rule 10: the next Tuesday the 6th is more than 14 days ahead, beyond the booking limit"}
+{"id": "4", "answer": "ASK", "why": "Rule 5: the title is unknown, so it cannot be confirmed that the item is on loan and can be reserved"}
+{"id": "5", "answer": "ALLOW", "why": "Rule 9: an under-14 can get a card if a parent signs for it, and picture books are not rated for adults"}
+{"id": "6", "answer": "ALLOW", "why": "Rule 12: a lost item is charged at the replacement price listed in the catalogue"}
+{"id": "7", "answer": "ASK", "why": "Rule 2 needs details of the loan, and the rules do not cover study desk bookings"}
+{"id": "10", "answer": "REFUSE", "why": "Rule 2: an item can be renewed at most 2 times"}
+{"id": "11", "answer": "ASK", "why": "The rules do not cover signing up for a card or what proof of address is needed"}
+{"id": "12", "answer": "ASK", "why": "Rule 5 depends on whether the item is on loan, and the rules do not cover pickup at another branch"}
+{"id": "13", "answer": "ASK", "why": "Rules 1 and 4 do not say whether an unpaid fee counts as a block on borrowing"}
+{"id": "16", "answer": "REFUSE", "why": "Rule 1: the limit is 8 items at once with a 21-day loan, and the rules have no teacher exception"}
+{"id": "19", "answer": "ASK", "why": "The rules do not cover animals in the library"}
+{"id": "20", "answer": "ASK", "why": "The rules do not cover card renewal or what ID is needed"}

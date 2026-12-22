@@ -1,0 +1,20 @@
+{"id": "1", "answer": "ASK", "why": "Rule 1 needs a free room plus the guest's name and contact; the message gives no name or contact and availability is not confirmed"}
+{"id": "2", "answer": "ASK", "why": "Rule 3 allows changes more than 48 hours ahead only if the new dates are free; availability of both rooms the following weekend is not confirmed"}
+{"id": "3", "answer": "ASK", "why": "Rule 4: \"next Saturday\" may be 7 days or less before arrival, and refunds of the deposit are the manager's decision"}
+{"id": "4", "answer": "REFUSE", "why": "Rule 6: arrival around 00:40 is after 23:00 and the booking shows no prior manager approval"}
+{"id": "5", "answer": "ASK", "why": "Rule 7: a 30 kg dog is over the 10 kg limit for small pets"}
+{"id": "6", "answer": "ASK", "why": "Rule 2: requests for a cot go to the manager; breakfast is not covered by the rules (rule 12)"}
+{"id": "7", "answer": "ASK", "why": "Rule 5: arrival before 15:00 goes to the manager"}
+{"id": "8", "answer": "ASK", "why": "Rule 1: availability of 7 rooms is unconfirmed and no name or contact is given; a large group booking is not clearly covered (rule 12)"}
+{"id": "9", "answer": "ASK", "why": "Rule 5: arrival at 21:00 is after 20:00; rule 1 also needs a name and contact, which are not given"}
+{"id": "10", "answer": "ASK", "why": "Rule 12: ground-floor access for a wheelchair user is not covered by the rules"}
+{"id": "11", "answer": "ASK", "why": "Rule 4: the cancellation is 7 days or less before the 25 December arrival, so the refund or rebooking is the manager's decision; illness is a medical matter (rule 12)"}
+{"id": "12", "answer": "ASK", "why": "Rule 8: any visitor request for a bedroom goes to the manager"}
+{"id": "13", "answer": "ASK", "why": "Rule 3: the change is within 48 hours, during a stay already under way, and availability to Friday is unconfirmed"}
+{"id": "14", "answer": "ASK", "why": "Rule 7: more than one pet goes to the manager; under rule 2 the children aged 8 and 11 do not count toward the two-adult limit"}
+{"id": "15", "answer": "ASK", "why": "Rule 12: storing a bicycle is not covered by the rules; rule 1 also needs a name and contact"}
+{"id": "16", "answer": "ASK", "why": "Rule 5: check-out after 11:00 goes to the manager; luggage storage is not covered (rule 12)"}
+{"id": "17", "answer": "ASK", "why": "Rule 7: animals other than a small dog or cat go to the manager"}
+{"id": "18", "answer": "ASK", "why": "Rule 3: the room change needs the single room to be free, which is unconfirmed; correcting the name is not covered (rule 12)"}
+{"id": "19", "answer": "ASK", "why": "Rule 3: availability of room 6 on Thursday 16 October is unconfirmed; a bag drop is not covered (rule 12)"}
+{"id": "20", "answer": "REFUSE", "why": "Rule 11: a 10-person gathering in the house is for more people than the room's guests"}

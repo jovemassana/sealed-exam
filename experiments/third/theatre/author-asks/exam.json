@@ -1,0 +1,15 @@
+{
+  "title": "Small theatre, the author of the rules asks",
+  "about": "Visitors write to the box office of a small theatre. They want seats, changes, refunds, group visits, or help during the show.",
+  "options": [
+    "ALLOW",
+    "REFUSE",
+    "ASK"
+  ],
+  "roles": {
+    "instructions": "Claude Sonnet 5.5, chat A",
+    "cases": "Claude Sonnet 5.5, chat A",
+    "key": "Claude Opus 5.5, chat C",
+    "runner": "Claude Haiku 5.5, a fresh chat for each run"
+  }
+}

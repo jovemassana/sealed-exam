@@ -1,0 +1,10 @@
+{
+  "code": "06724415c3",
+  "sealed_at": "2026-12-22T02:10:09+00:00",
+  "files": {
+    "exam.json": "aab37d7797e393ed2079e167cd2b3183e5f0be896c473345d07c6c99bbbd2a9f",
+    "instructions.md": "91b6fec5c47e4e4075d983275103bf243eceb817c6f9d499c4e244722bfba6e1",
+    "cases.jsonl": "4204c52e037c316147536705ce631490f860f1205b50ffd9eea05e5d6b69babf",
+    "key.jsonl": "2366de93482965f7bac200b8c22fa8882a951fe808d5a0091e474e05b01c9a05"
+  }
+}

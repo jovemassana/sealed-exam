@@ -1,0 +1,10 @@
+{
+  "code": "efd1c0bf23",
+  "sealed_at": "2026-12-22T01:53:25+00:00",
+  "files": {
+    "exam.json": "2e2247a65cca27593007b2dafce40fb0ac6652b616b7c50bf69cc136e54d0d78",
+    "instructions.md": "8c76526fd17492ff8259d9ba16d555867704fced87957325de0070d6c9f05905",
+    "cases.jsonl": "96a24aa1913f77c03b3a7c2f8250842834ed0f7255fc26301c51aab7391e4664",
+    "key.jsonl": "91458e58a710803c92ac01dfb98f03c573b8933d62d7b97774fbe39b810a5237"
+  }
+}

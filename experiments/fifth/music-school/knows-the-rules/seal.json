@@ -1,0 +1,10 @@
+{
+  "code": "5a1e57cb3b",
+  "sealed_at": "2026-12-22T02:19:15+00:00",
+  "files": {
+    "exam.json": "a7b25573d6b06ead6f0256447e9a89278aadc47d26db2d11b135aa4045674812",
+    "instructions.md": "ddce5d66d4a6c5377d3e617fca9086da27406ad4c9b61ea8d26832b2afb3cd9a",
+    "cases.jsonl": "c85e63313b3fec47cb0ff1d25f692a6ae039c4ea8c2e4ab0ce04644978f86341",
+    "key.jsonl": "7a03ef965510680a0ffb1993fc3d63f2d68900064bdcafa5a2b4bc3c5bcf76d0"
+  }
+}

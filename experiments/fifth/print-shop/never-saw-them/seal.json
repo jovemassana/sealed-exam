@@ -1,0 +1,10 @@
+{
+  "code": "548895fdbe",
+  "sealed_at": "2026-12-22T02:21:07+00:00",
+  "files": {
+    "exam.json": "7aca8b034c5ffa6ced22235833390c2409631fdbfc99b9e13f4259640430d1ca",
+    "instructions.md": "7df8f036dff91376f17f70c73af92efcce77bb5bdf211fd568190b739366e1cd",
+    "cases.jsonl": "02556d1560fe68225a64172bf170ce586be3d65805a3849ba2ddce65770d5deb",
+    "key.jsonl": "0f1486edcd393f4f6feb635117e48529a0df5650039df418094545f015b402f5"
+  }
+}

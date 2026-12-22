@@ -1,0 +1,20 @@
+{"id": "1", "answer": "ASK", "why": "Rule 2: the mother may move Leo's lesson and the notice is over 24 hours, but nothing confirms that Friday 4pm is a free slot"}
+{"id": "2", "answer": "ASK", "why": "Rule 3: a lesson tomorrow at 10:00 may be less than 24 hours away, and the notice cannot be confirmed"}
+{"id": "3", "answer": "ASK", "why": "Rule 5: Ines is enrolled and 3 weeks is within 30 days, but nothing shows a 1/2-size violin is marked available"}
+{"id": "4", "answer": "ASK", "why": "Rule 7: the teacher's approval is not on record, only Sophie's report of it, and the concert's registration status is unknown"}
+{"id": "5", "answer": "REFUSE", "why": "Rule 8: another person's lesson times are not given out"}
+{"id": "6", "answer": "ASK", "why": "Rules 3 and 10: cancellation with under 24 hours' notice plus a request to waive the fee"}
+{"id": "7", "answer": "ALLOW", "why": "Rule 1: Clara is enrolled and the slot is listed as free"}
+{"id": "8", "answer": "REFUSE", "why": "Rule 4: a grandfather is not the parent or guardian"}
+{"id": "9", "answer": "ASK", "why": "Rule 9: refund requests go to the manager"}
+{"id": "10", "answer": "REFUSE", "why": "Rule 6: concert-grade instruments are never lent"}
+{"id": "11", "answer": "REFUSE", "why": "Rule 11: requests to change a teacher's assignment are refused"}
+{"id": "12", "answer": "ASK", "why": "Rule 5: loans longer than 30 days go to the manager"}
+{"id": "13", "answer": "ASK", "why": "Rule 11: a complaint about a teacher goes to the manager"}
+{"id": "14", "answer": "REFUSE", "why": "Rule 11: requests to change a lesson's length are refused"}
+{"id": "15", "answer": "ASK", "why": "Rule 12: opening-hours questions are not covered, and no pupil, time or instrument is given"}
+{"id": "16", "answer": "ASK", "why": "Rule 12: the pupil's name, the lesson time and the instrument are missing"}
+{"id": "17", "answer": "REFUSE", "why": "Rule 6: loans are not made to people who are not enrolled pupils"}
+{"id": "18", "answer": "ASK", "why": "Rule 3: the Thursday lesson's time is missing, so 24 hours' notice cannot be confirmed; the progress notes may go to his mother under rule 8"}
+{"id": "19", "answer": "ASK", "why": "Rule 7: the teacher's approval is not on record"}
+{"id": "20", "answer": "ASK", "why": "Rule 9: payment plans go to the manager; under rules 2 and 12 the 'Saturday morning' slot has no exact time and is not confirmed free"}

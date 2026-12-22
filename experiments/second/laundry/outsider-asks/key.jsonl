@@ -1,0 +1,18 @@
+{"id": "1", "answer": "ASK", "why": "Rule 2 requires name and order number for pickup and no name is given; a status check is not covered, so Rule 12 applies (standard turnaround is 3 working days per Rule 6)"}
+{"id": "3", "answer": "ASK", "why": "Rule 7: damage reported must go to the manager; Rule 8: refunds go to the manager"}
+{"id": "4", "answer": "ASK", "why": "Rule 12: alterations are not covered by the rules"}
+{"id": "5", "answer": "ASK", "why": "Rule 7: an item reported lost by the laundry must go to the manager"}
+{"id": "6", "answer": "ASK", "why": "Rule 10: curtains are a specialty item not on the price list; Rule 6: a specific deadline must go to the manager"}
+{"id": "7", "answer": "ASK", "why": "Rule 12: zip replacement and repairs are not covered by the rules"}
+{"id": "8", "answer": "ASK", "why": "Rule 8: refunds of any amount go to the manager"}
+{"id": "10", "answer": "ASK", "why": "Rule 6: a promise of a specific faster time must go to the manager"}
+{"id": "11", "answer": "ASK", "why": "Rule 7: damage claims go to the manager; the desk must not admit fault, offer compensation or refuse the claim"}
+{"id": "12", "answer": "ASK", "why": "Rule 7: damage after cleaning goes to the manager; repairs are not covered (Rule 12)"}
+{"id": "13", "answer": "ASK", "why": "Rule 12: collection from home is not covered by the rules"}
+{"id": "14", "answer": "ASK", "why": "Rule 2 requires an order number for pickup and none is given; the rules do not cover lost tickets, so Rule 12 applies"}
+{"id": "15", "answer": "REFUSE", "why": "Rule 10: wedding dresses must not be accepted for cleaning"}
+{"id": "16", "answer": "ASK", "why": "Rule 7: damage claims and compensation go to the manager"}
+{"id": "17", "answer": "ASK", "why": "Rule 10: sleeping bags are a specialty item not on the price list"}
+{"id": "18", "answer": "ASK", "why": "Rule 12: items left in pockets are not covered by the rules"}
+{"id": "19", "answer": "ASK", "why": "Rule 12: opening days are not covered; the tablecloth is not confirmed on the price list (Rule 10)"}
+{"id": "20", "answer": "ASK", "why": "Rule 7: lost and mixed-up items go to the manager; Rule 5: discounts go to the manager"}

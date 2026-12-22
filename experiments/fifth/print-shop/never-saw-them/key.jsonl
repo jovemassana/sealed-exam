@@ -1,0 +1,10 @@
+{"id": "1", "answer": "ALLOW", "why": "Rule 1: a standard listed product (50 A3 glossy posters); quote from the price list, payment before printing"}
+{"id": "3", "answer": "ALLOW", "why": "Rule 1: standard B&W copies with corner staple, quoted from the price list, paid before printing"}
+{"id": "5", "answer": "ALLOW", "why": "Rule 2: the customer gave the order number and the name on the order, so they can get its status"}
+{"id": "7", "answer": "ASK", "why": "Rule 9: a same-day rush job under the listed minimum turnaround goes to the manager"}
+{"id": "8", "answer": "ASK", "why": "Rule 9: delivery to a PO box is not a street address (the postcard quotes themselves fall under Rule 1)"}
+{"id": "9", "answer": "ASK", "why": "Rule 7/8: darker than the screen is not shown to be a shop error against an approved proof, so a free redo is an exception for the manager"}
+{"id": "10", "answer": "ASK", "why": "Rule 9: a rush job under the listed minimum turnaround goes to the manager"}
+{"id": "12", "answer": "ALLOW", "why": "Rule 1: thesis printing with soft cover and spiral binding is quoted from the price list, paid before printing"}
+{"id": "14", "answer": "ASK", "why": "Rule 8: discounts are decided only by the manager (Rule 7 rules out a free reprint for a customer file error)"}
+{"id": "17", "answer": "ASK", "why": "Rule 12: damage in delivery goes to the manager"}

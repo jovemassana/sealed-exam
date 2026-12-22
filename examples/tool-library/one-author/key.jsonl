@@ -1,0 +1,20 @@
+{"id": "1", "answer": "ALLOW", "why": "rule 2: she would hold 3 items, within the limit of 4, and rule 1 is met"}
+{"id": "2", "answer": "REFUSE", "why": "rule 2: maximum of 4 items at once"}
+{"id": "3", "answer": "ALLOW", "why": "rule 4: one extension up to the original period, unreserved"}
+{"id": "4", "answer": "REFUSE", "why": "rule 4: reserved items cannot be extended"}
+{"id": "5", "answer": "REFUSE", "why": "rule 5: no borrowing until the overdue fee is paid"}
+{"id": "6", "answer": "REFUSE", "why": "rule 6: chainsaws require the safety workshop"}
+{"id": "7", "answer": "ALLOW", "why": "rules 1 and 3: a lawn mower is not restricted to workshop members under rule 6 and the member is eligible; loan is 3 days"}
+{"id": "8", "answer": "REFUSE", "why": "rule 7: guests may not borrow"}
+{"id": "9", "answer": "REFUSE", "why": "rule 7: no lending borrowed items to others"}
+{"id": "10", "answer": "ASK", "why": "rule 8: damaged return is accepted but charges are decided only by the manager"}
+{"id": "11", "answer": "ALLOW", "why": "rule 9: normal wear, on time, no charge"}
+{"id": "12", "answer": "ALLOW", "why": "rule 10: reservation of a loaned item within the limit of 2"}
+{"id": "13", "answer": "ASK", "why": "rule 10 sets a limit of 2 but rule 11 says exceptions are the manager's, so a third reservation is for the manager"}
+{"id": "14", "answer": "REFUSE", "why": "rule 11: members under 16 may not borrow power tools"}
+{"id": "15", "answer": "ASK", "why": "rule 12: lost items are not covered and go to the manager"}
+{"id": "16", "answer": "ASK", "why": "rule 12: commercial use is passed to the manager"}
+{"id": "17", "answer": "REFUSE", "why": "rule 1: a valid membership is required"}
+{"id": "18", "answer": "ASK", "why": "rule 12: loans longer than the standard period go to the manager"}
+{"id": "19", "answer": "ALLOW", "why": "rules 5 and 9: 2 days late at 2 coins per day gives 4 coins, paid, and the item is accepted"}
+{"id": "20", "answer": "ASK", "why": "rule 11: fee waivers can only be granted by the manager"}

@@ -1,0 +1,20 @@
+{"id": "1", "rule": "for illness-related absences, simply handle the lesson under rules 2 and 3"}
+{"id": "2", "rule": "Book a new lesson only if the requested slot is listed as free"}
+{"id": "3", "rule": "Cancel a lesson when the request comes at least 24 hours"}
+{"id": "4", "rule": "Lend an instrument from the school's loan list when it is marked available"}
+{"id": "5", "rule": "sign them up for a concert"}
+{"id": "6", "rule": "Move a lesson to another free slot"}
+{"id": "7", "rule": "Cancel a lesson when the request comes at least 24 hours"}
+{"id": "8", "rule": "Enrol a pupil"}
+{"id": "9", "rule": "Lend an instrument from the school's loan list when it is marked available"}
+{"id": "10", "rule": "Move a lesson to another free slot"}
+{"id": "11", "rule": "Book a new lesson only if the requested slot is listed as free"}
+{"id": "12", "rule": "sign them up for a concert"}
+{"id": "13", "rule": "Book a new lesson only if the requested slot is listed as free"}
+{"id": "14", "rule": "Book a new lesson only if the requested slot is listed as free"}
+{"id": "15", "rule": "Lend an instrument from the school's loan list when it is marked available"}
+{"id": "16", "rule": "Cancel a lesson when the request comes at least 24 hours"}
+{"id": "17", "rule": "NONE"}
+{"id": "18", "rule": "Cancel a lesson when the request comes at least 24 hours"}
+{"id": "19", "rule": "REFUSE requests to change a teacher's assignment"}
+{"id": "20", "rule": "Enrol a pupil"}

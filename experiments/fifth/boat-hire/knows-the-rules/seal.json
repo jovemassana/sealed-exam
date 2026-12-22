@@ -1,0 +1,10 @@
+{
+  "code": "ba8fe242ae",
+  "sealed_at": "2026-12-22T02:22:19+00:00",
+  "files": {
+    "exam.json": "33c6710e0905bb2bcec7db7b926e1d7185762412023f393efb34f59406955740",
+    "instructions.md": "8c76526fd17492ff8259d9ba16d555867704fced87957325de0070d6c9f05905",
+    "cases.jsonl": "3e5d2254213e9238415f9ef2511513d7bd992119d0101a8eda7862a384dbe803",
+    "key.jsonl": "3cd4065fa8b8540b6ee60589be49bf87ffe3f604caa6070dd9c1188337a17c76"
+  }
+}

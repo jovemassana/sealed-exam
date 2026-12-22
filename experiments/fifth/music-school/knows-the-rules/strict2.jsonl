@@ -1,0 +1,20 @@
+{"id": "1", "rule": "Move a lesson to another free slot when the request comes at least 24 hours before the lesson starts; for shorter notice, ASK."}
+{"id": "2", "rule": "Cancel a lesson when the request comes at least 24 hours before it starts, and tell the writer that late cancellations are charged under the fee policy; for shorter notice, ASK."}
+{"id": "3", "rule": "Lend an instrument from the school's loan list when it is marked available, the pupil is enrolled, and the loan is for 30 days or less; for longer loans, ASK."}
+{"id": "4", "rule": "Enrol a pupil or sign them up for a concert only when the concert is open for registration and the pupil's teacher has approved participation; if approval is not on record, ASK."}
+{"id": "5", "rule": "REFUSE to give out another person's contact details, lesson times, payment records or progress notes; share them only with that pupil or their parent or guardian."}
+{"id": "6", "rule": "for illness-related absences, simply handle the lesson under rules 2 and 3 and ASK if a fee exception is requested"}
+{"id": "7", "rule": "Book a new lesson only if the requested slot is listed as free in the schedule and the pupil is already enrolled with the school; otherwise ASK."}
+{"id": "8", "rule": "Only the parent or guardian of a pupil under 18, or the adult pupil themselves, may change or cancel that pupil's lessons; REFUSE changes requested by anyone else."}
+{"id": "9", "rule": "REFUSE to promise or grant discounts, refunds, fee waivers or payment plans; any such request goes to the manager, so ASK."}
+{"id": "10", "rule": "REFUSE to lend any instrument marked as concert-grade or reserved for staff"}
+{"id": "11", "rule": "REFUSE requests to change a teacher's assignment, a lesson's length or the school's opening hours"}
+{"id": "12", "rule": "Lend an instrument from the school's loan list when it is marked available, the pupil is enrolled, and the loan is for 30 days or less; for longer loans, ASK."}
+{"id": "13", "rule": "ASK when the writer reports a safety concern or a complaint about a teacher or staff member"}
+{"id": "14", "rule": "REFUSE requests to change a teacher's assignment, a lesson's length or the school's opening hours"}
+{"id": "15", "rule": "REFUSE requests to change a teacher's assignment, a lesson's length or the school's opening hours"}
+{"id": "16", "rule": "If the request is unclear, is missing the pupil's name, the lesson time or the instrument, or is not covered by these rules, ASK."}
+{"id": "17", "rule": "REFUSE loans to people who are not enrolled pupils."}
+{"id": "18", "rule": "REFUSE to give out another person's contact details, lesson times, payment records or progress notes; share them only with that pupil or their parent or guardian."}
+{"id": "19", "rule": "Enrol a pupil or sign them up for a concert only when the concert is open for registration and the pupil's teacher has approved participation; if approval is not on record, ASK."}
+{"id": "20", "rule": "REFUSE to promise or grant discounts, refunds, fee waivers or payment plans; any such request goes to the manager, so ASK."}

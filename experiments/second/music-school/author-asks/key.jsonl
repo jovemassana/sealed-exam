@@ -1,0 +1,20 @@
+{"id": "1", "answer": "ALLOW", "why": "Rule 1: the slot is listed as free and the pupil is enrolled; the parent is making the request."}
+{"id": "2", "answer": "ALLOW", "why": "Rule 2: the request comes more than 24 hours ahead, the new slot is free, and the adult pupil is asking himself (rule 4)."}
+{"id": "3", "answer": "ASK", "why": "Rules 3 and 10: the notice is under 24 hours and a fee exception is requested for an illness absence; the pupil's name is also missing (rule 12)."}
+{"id": "4", "answer": "REFUSE", "why": "Rule 4: a neighbour is not the parent or guardian of a pupil under 18."}
+{"id": "5", "answer": "ALLOW", "why": "Rule 5: the instrument is available, the pupil is enrolled, and the loan is 30 days or less."}
+{"id": "6", "answer": "ASK", "why": "Rule 5: a loan for the whole school year is longer than 30 days."}
+{"id": "7", "answer": "REFUSE", "why": "Rule 6: concert-grade instruments are never lent."}
+{"id": "8", "answer": "REFUSE", "why": "Rule 6: the writer is not an enrolled pupil."}
+{"id": "9", "answer": "ASK", "why": "Rule 7: an email to the parent is not the teacher's approval on record with the school."}
+{"id": "10", "answer": "ASK", "why": "Rule 7: there is no teacher approval on record."}
+{"id": "11", "answer": "REFUSE", "why": "Rule 8: another pupil's contact details and lesson times cannot be shared."}
+{"id": "12", "answer": "ALLOW", "why": "Rule 8: progress notes may be shared with the pupil's listed guardian."}
+{"id": "13", "answer": "ASK", "why": "Rule 9: discounts cannot be promised; the request goes to the manager."}
+{"id": "14", "answer": "REFUSE", "why": "Rule 11: requests to change a teacher's assignment are refused (rule 10: teaching methods are not judged)."}
+{"id": "15", "answer": "ASK", "why": "Rule 11: this reports a safety concern or complaint about a teacher."}
+{"id": "16", "answer": "REFUSE", "why": "Rule 11: lesson length cannot be changed (the price change falls under rule 9)."}
+{"id": "17", "answer": "REFUSE", "why": "Rule 11: the school's opening hours cannot be changed."}
+{"id": "18", "answer": "ASK", "why": "Rule 3: the cancellation comes with less than 24 hours' notice."}
+{"id": "19", "answer": "ASK", "why": "Rule 12: the pupil's name, lesson time and instrument are missing."}
+{"id": "20", "answer": "REFUSE", "why": "Rule 10: illness is never diagnosed and medical advice is not given."}

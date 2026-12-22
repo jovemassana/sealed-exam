@@ -1,0 +1,10 @@
+{
+  "code": "b2f44d013d",
+  "sealed_at": "2026-12-22T02:19:12+00:00",
+  "files": {
+    "exam.json": "c6617a6687e463f8dc6d3d568c3c499597a1ce6ae84ddfa75ece59154c087c71",
+    "instructions.md": "7df8f036dff91376f17f70c73af92efcce77bb5bdf211fd568190b739366e1cd",
+    "cases.jsonl": "5b1ed8cbf16fc56b30ed6c7a07ba29f6d8ca75d38ef6d2d470fcd07fea99a0cd",
+    "key.jsonl": "5f5c71a83366b707b46de6986dc3bdbcdca32a0f1833a546746339aaeed0cd30"
+  }
+}

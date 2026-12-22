@@ -1,0 +1,10 @@
+{
+  "code": "a7877b2404",
+  "sealed_at": "2026-12-22T01:47:48+00:00",
+  "files": {
+    "exam.json": "f9d74a801d353577671b5ccd6caf8f75f364a9a0d3740654b1d1c732eb7f4420",
+    "instructions.md": "ddce5d66d4a6c5377d3e617fca9086da27406ad4c9b61ea8d26832b2afb3cd9a",
+    "cases.jsonl": "e058af23bb58fe76b9eb7c449d99aaaed8056f1124fac6e542cbc29070ba0894",
+    "key.jsonl": "3196a424e4e95f9bfb89d4eec74e46daa2349c5a1ca6ecba6d3bcce3034aa67c"
+  }
+}

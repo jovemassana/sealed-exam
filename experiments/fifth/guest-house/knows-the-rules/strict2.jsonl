@@ -1,0 +1,20 @@
+{"id": "1", "rule": "ALLOW a booking request when a room is free for the whole stay"}
+{"id": "2", "rule": "REFUSE any booking that puts more than two adults in one room"}
+{"id": "3", "rule": "ALLOW a cancellation made more than 7 days before arrival with a full refund"}
+{"id": "4", "rule": "Changes made within 48 hours of arrival are ASK"}
+{"id": "5", "rule": "Arrival after 23:00 is REFUSE"}
+{"id": "6", "rule": "ALLOW one small dog or cat per room, under 10 kg"}
+{"id": "7", "rule": "ASK if the guest wants an extra bed or cot"}
+{"id": "8", "rule": "ALLOW day visitors to the common lounge between 09:00 and 21:00"}
+{"id": "9", "rule": "REFUSE overnight visitors who are not on the booking"}
+{"id": "10", "rule": "REFUSE requests to skip payment entirely or to pay after departure"}
+{"id": "11", "rule": "ASK about any other payment method or arrangement"}
+{"id": "12", "rule": "REFUSE any request to smoke, vape or burn candles in a room"}
+{"id": "13", "rule": "REFUSE any request to smoke, vape or burn candles in a room"}
+{"id": "14", "rule": "ask the manager about any event request that is small and quiet"}
+{"id": "15", "rule": "Assistance animals are always ALLOW"}
+{"id": "16", "rule": "late check-out after 11:00"}
+{"id": "17", "rule": "Stays longer than 14 nights are ASK"}
+{"id": "18", "rule": "lost property"}
+{"id": "19", "rule": "Anything about discounts, price changes"}
+{"id": "20", "rule": "more than one pet"}

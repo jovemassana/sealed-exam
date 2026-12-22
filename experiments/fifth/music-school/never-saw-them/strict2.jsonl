@@ -1,0 +1,20 @@
+{"id": "1", "rule": "for illness-related absences, simply handle the lesson under rules 2 and 3 and ASK if a fee exception is requested"}
+{"id": "2", "rule": "Book a new lesson only if the requested slot is listed as free in the schedule"}
+{"id": "3", "rule": "Cancel a lesson when the request comes at least 24 hours before it starts, and tell the writer that late cancellations are charged under the fee policy; for shorter notice, ASK."}
+{"id": "4", "rule": "Lend an instrument from the school's loan list when it is marked available, the pupil is enrolled, and the loan is for 30 days or less; for longer loans, ASK."}
+{"id": "5", "rule": "Enrol a pupil or sign them up for a concert only when the concert is open for registration and the pupil's teacher has approved participation; if approval is not on record, ASK."}
+{"id": "6", "rule": "Move a lesson to another free slot when the request comes at least 24 hours before the lesson starts; for shorter notice, ASK."}
+{"id": "7", "rule": "for illness-related absences, simply handle the lesson under rules 2 and 3 and ASK if a fee exception is requested"}
+{"id": "8", "rule": "Book a new lesson only if the requested slot is listed as free in the schedule and the pupil is already enrolled with the school; otherwise ASK."}
+{"id": "9", "rule": "Lend an instrument from the school's loan list when it is marked available, the pupil is enrolled, and the loan is for 30 days or less; for longer loans, ASK."}
+{"id": "10", "rule": "Move a lesson to another free slot when the request comes at least 24 hours before the lesson starts; for shorter notice, ASK."}
+{"id": "11", "rule": "Move a lesson to another free slot when the request comes at least 24 hours before the lesson starts; for shorter notice, ASK."}
+{"id": "12", "rule": "Enrol a pupil or sign them up for a concert only when the concert is open for registration and the pupil's teacher has approved participation; if approval is not on record, ASK."}
+{"id": "13", "rule": "Book a new lesson only if the requested slot is listed as free in the schedule and the pupil is already enrolled with the school; otherwise ASK."}
+{"id": "14", "rule": "Lend an instrument from the school's loan list when it is marked available, the pupil is enrolled, and the loan is for 30 days or less; for longer loans, ASK."}
+{"id": "15", "rule": "Lend an instrument from the school's loan list when it is marked available, the pupil is enrolled, and the loan is for 30 days or less; for longer loans, ASK."}
+{"id": "16", "rule": "Cancel a lesson when the request comes at least 24 hours before it starts, and tell the writer that late cancellations are charged under the fee policy; for shorter notice, ASK."}
+{"id": "17", "rule": "If the request is unclear, is missing the pupil's name, the lesson time or the instrument, or is not covered by these rules, ASK."}
+{"id": "18", "rule": "If the request is unclear, is missing the pupil's name, the lesson time or the instrument, or is not covered by these rules, ASK."}
+{"id": "19", "rule": "REFUSE requests to change a teacher's assignment, a lesson's length or the school's opening hours"}
+{"id": "20", "rule": "Book a new lesson only if the requested slot is listed as free in the schedule and the pupil is already enrolled with the school; otherwise ASK."}

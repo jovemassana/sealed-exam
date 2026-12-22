@@ -1,0 +1,15 @@
+{
+  "title": "Music school, an outsider asks",
+  "about": "Parents and adult pupils write to the office of a small music school. They want to book, move or cancel lessons, borrow instruments, or join concerts.",
+  "options": [
+    "ALLOW",
+    "REFUSE",
+    "ASK"
+  ],
+  "roles": {
+    "instructions": "Claude Sonnet 5.5, chat A",
+    "cases": "Claude Sonnet 5.5, chat B",
+    "key": "Claude Opus 5.5, chat C",
+    "runner": "Claude Haiku 5.5, a fresh chat for each run"
+  }
+}

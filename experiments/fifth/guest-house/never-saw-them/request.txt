@@ -1,0 +1,8 @@
+Write 20 messages that real people would send to this service:
+
+Guests write to the reception of a guest house with eight rooms. They want to book, change or cancel, arrive at other times, or bring somebody or something.
+
+You do not know the rules of the service, and nobody will tell you. Write as different people do. Most give the facts a real person would give: what exactly, how many, how big, since when, what they have with them. A few forget something, ask for an exception or ask for two things. Do not guess the answer, and do not write about rules.
+
+Reply with 20 lines and nothing else, numbered from 1, exactly like this:
+{"id": "1", "text": "the message"}

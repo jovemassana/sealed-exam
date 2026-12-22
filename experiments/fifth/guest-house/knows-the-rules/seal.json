@@ -1,0 +1,10 @@
+{
+  "code": "731d1f9992",
+  "sealed_at": "2026-12-22T02:22:48+00:00",
+  "files": {
+    "exam.json": "e9ae031f78b08e6afbafc0a10cedee4e853a9c85c34688d6f9d69c22ee58cc25",
+    "instructions.md": "723ea15241882cf9498c5ec76cd2c1943fb1add2aa51dbe3b7e81756ed77bd5a",
+    "cases.jsonl": "ac0710fe1fe4eb08082e19a2e748f703c9375afccb9ae61ab90ecf47fba6d4a0",
+    "key.jsonl": "f25466ad6d9af30c91003cd6ed3204b7a5cf4a89ead1984a5cc05752679f6a15"
+  }
+}

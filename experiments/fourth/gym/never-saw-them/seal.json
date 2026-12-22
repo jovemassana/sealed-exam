@@ -1,0 +1,10 @@
+{
+  "code": "67da5375a3",
+  "sealed_at": "2026-12-22T02:12:36+00:00",
+  "files": {
+    "exam.json": "8ead9d8506084b4e4adc119ad270986b61a9d7220428774f04bb21de0af7a6d5",
+    "instructions.md": "0ba0be98e5ca4674d5a940dbfbdbdcbac1a69d057f3093c73bbd4ab967cf613a",
+    "cases.jsonl": "a1a1469577bfa2fdf9ffa639f975c50dbe5db2d1787f3df2646cb901e3897d59",
+    "key.jsonl": "af493d28f0a1e2ff152a834af2796353d5d8594df90d51fdce93ce4af73938f5"
+  }
+}

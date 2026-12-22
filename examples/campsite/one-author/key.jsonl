@@ -1,0 +1,20 @@
+{"id": "1", "answer": "ALLOW", "why": "rule 1: arrival after 14:00 is fine"}
+{"id": "2", "answer": "ASK", "why": "rule 1: arrival before 14:00 goes to the manager"}
+{"id": "3", "answer": "ALLOW", "why": "rule 2: one dog on a lead per pitch"}
+{"id": "4", "answer": "REFUSE", "why": "rule 2: dogs never allowed in cabins"}
+{"id": "5", "answer": "ASK", "why": "rule 2: more than one dog goes to the manager"}
+{"id": "6", "answer": "ALLOW", "why": "rule 3: up to 4 day visitors until 22:00 with sign-in"}
+{"id": "7", "answer": "ASK", "why": "rule 3: more than 4 visitors goes to the manager"}
+{"id": "8", "answer": "ASK", "why": "rule 3: overnight visitors go to the manager"}
+{"id": "9", "answer": "REFUSE", "why": "rule 4: amplified music in quiet hours is refused"}
+{"id": "10", "answer": "ALLOW", "why": "rule 5: staff visit for noise report"}
+{"id": "11", "answer": "ASK", "why": "rule 5: eviction requests go to the manager"}
+{"id": "12", "answer": "ALLOW", "why": "rule 6: 14 or more days notice gets refund"}
+{"id": "13", "answer": "REFUSE", "why": "rule 7: short notice, no refund; weather is not a special case needing the manager"}
+{"id": "14", "answer": "ASK", "why": "rule 7: illness claims go to the manager"}
+{"id": "15", "answer": "ALLOW", "why": "rule 8: first change at least 7 days before with free space"}
+{"id": "16", "answer": "ASK", "why": "rule 8: a second change goes to the manager"}
+{"id": "17", "answer": "REFUSE", "why": "rule 9: no open ground fires"}
+{"id": "18", "answer": "ALLOW", "why": "rule 9: hired raised bowl before 22:00, no ban"}
+{"id": "19", "answer": "REFUSE", "why": "rule 10: no barbecues in or under awnings"}
+{"id": "20", "answer": "ASK", "why": "rule 11: discount requests go to the manager"}

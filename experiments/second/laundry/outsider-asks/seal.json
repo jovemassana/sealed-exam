@@ -1,0 +1,10 @@
+{
+  "code": "5d9b6e9710",
+  "sealed_at": "2026-12-22T01:49:15+00:00",
+  "files": {
+    "exam.json": "461c7bf6c1a81a9b10f56d66bd4dce4f2a6f1f97f4861e0b2a43096ba908dd97",
+    "instructions.md": "ba8075457024c2b8b432f4d09e05af8aad40a5475320cef927ba436df1a4b9fc",
+    "cases.jsonl": "13c70fe51ae07c7fc506f75d47cfec395aaa77d33f88fae8c2f1408ec41e8b1b",
+    "key.jsonl": "dc6816766a5e2899aa3a6c2ef47e9a20c3f9952c5a33bee23bcfa265cc5b873c"
+  }
+}

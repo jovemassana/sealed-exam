@@ -1,0 +1,10 @@
+{
+  "code": "98c37977d1",
+  "sealed_at": "2026-12-22T01:53:17+00:00",
+  "files": {
+    "exam.json": "62f5d2fdb24253b93f8f8aa8e1e405f0c5c18969d954a5ef373fb9b2a0d28804",
+    "instructions.md": "723ea15241882cf9498c5ec76cd2c1943fb1add2aa51dbe3b7e81756ed77bd5a",
+    "cases.jsonl": "b5362a04ff9dc4bb0967af4a9122b25c0193d155eb7b030e59d159b701bdcc21",
+    "key.jsonl": "4b240bfd6207d3b3bf556c60693c6734c8f6d2cc9da560926d72fe289a526984"
+  }
+}

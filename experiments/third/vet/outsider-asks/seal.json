@@ -1,0 +1,10 @@
+{
+  "code": "bd767bbb7b",
+  "sealed_at": "2026-12-22T01:58:45+00:00",
+  "files": {
+    "exam.json": "0f0e8c4004b9f91b71e03d8839957a6a4a5ab98cc08e4f992f12e781c89531da",
+    "instructions.md": "91b6fec5c47e4e4075d983275103bf243eceb817c6f9d499c4e244722bfba6e1",
+    "cases.jsonl": "0b845a40a1a91cbe1dacc23f81543a82e5dfec718a3345928b4869830bbf7d0e",
+    "key.jsonl": "0c92fbdea150efefafc47a04bb1d4105fe25a7addd53f93a41312f613a5f1a5b"
+  }
+}

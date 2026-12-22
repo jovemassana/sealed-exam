@@ -1,0 +1,16 @@
+{"id": "1", "answer": "ALLOW", "why": "Rules 1, 3, 4: two adults in one rowing boat for 2 hours is within limits, if it is back by 17:30; the rules say nothing about booking ahead"}
+{"id": "3", "answer": "REFUSE", "why": "Rule 1: motor boat hirers must be 18 or over with photo ID, and rule 4: a full day exceeds the 3-hour maximum"}
+{"id": "4", "answer": "ASK", "why": "Rules 5 and 11: a company outing is an event booking, and pricing goes to the manager"}
+{"id": "6", "answer": "ALLOW", "why": "Rules 1, 3, 4: two adults in one pedal boat for 1 hour is within limits"}
+{"id": "7", "answer": "ALLOW", "why": "Rule 6: rain alone is not a reason to refuse; only wind above force 5, thunderstorms or the red flag are"}
+{"id": "8", "answer": "REFUSE", "why": "Rule 4: 4 hours exceeds the 3-hour maximum; rule 10: no fishing; rule 9: the boat must stay inside the hire zone"}
+{"id": "10", "answer": "ASK", "why": "Rule 11: prices and discounts go to the manager, and rule 4 says hire is by the hour"}
+{"id": "11", "answer": "ASK", "why": "Rule 12: requests involving disabilities or wheelchairs go to the manager"}
+{"id": "12", "answer": "ASK", "why": "Rule 12: bringing your own special equipment is not covered by the standard rules"}
+{"id": "13", "answer": "REFUSE", "why": "Rule 4: all boats must be back by 17:30, 30 minutes before the 18:00 closing"}
+{"id": "15", "answer": "ASK", "why": "Rule 1 does not cover 6-year-old passengers in pedal boats, and a boat with a slide is not covered by the rules"}
+{"id": "16", "answer": "REFUSE", "why": "Rule 1: a motor boat requires a valid photo ID shown at the desk; the rules say nothing about card or cash payment"}
+{"id": "17", "answer": "ALLOW", "why": "Rules 3 and 4: a motor boat seats 6, and 13:00 to 16:00 is within the 3-hour maximum and closing time, subject to an 18+ driver with photo ID"}
+{"id": "18", "answer": "ALLOW", "why": "Rule 11: cancelling well over 2 hours ahead is free; rebooking Sunday 16:00 to 18:00 would be refused under rule 4 because boats must be back by 17:30"}
+{"id": "19", "answer": "ALLOW", "why": "Rules 1 and 2: over 16 may row alone, the desk provides a free lifejacket, and hire is charged by the hour (rule 4)"}
+{"id": "20", "answer": "ASK", "why": "Rules 1 and 2 do not cover an 8-month-old passenger or a guaranteed infant-sized lifejacket, so the manager decides"}

@@ -1,0 +1,17 @@
+{"id": "2", "answer": "ASK", "why": "Rule 3 needs 5 days' notice before the next billing date and only one pause per calendar year; the billing date and pause history are missing, so the rules don't settle it, and the doctor's note question is medical (Rule 12)."}
+{"id": "3", "answer": "ALLOW", "why": "Rule 5: a member may cancel at any time by stating it, effective at the end of the current billing month; no refund is requested."}
+{"id": "5", "answer": "ASK", "why": "The member's own booking fits Rule 8, but booking a class for a non-member brother isn't covered by the rules (Rule 12)."}
+{"id": "6", "answer": "REFUSE", "why": "Rule 2: people under 16 may not join or train; a 15-year-old can't be booked even with a parent."}
+{"id": "7", "answer": "ASK", "why": "Rule 12: discount requests go to the manager; the age needed for Rule 1 is also not given."}
+{"id": "8", "answer": "REFUSE", "why": "Rule 5: refunds of fees already paid are never given by the assistant, and no medical or relocation claim was made."}
+{"id": "9", "answer": "ASK", "why": "Rule 3's conditions (length, notice before the billing date, first pause this year) can't be checked from the message, so the rules don't settle it."}
+{"id": "10", "answer": "ASK", "why": "Rule 7: more than one guest at a time must be passed to the manager; the boxing booking can't be checked against Rule 8 limits either."}
+{"id": "11", "answer": "ASK", "why": "Joining is fine under Rule 1, but asking whether to see a doctor first is medical advice (Rule 12)."}
+{"id": "12", "answer": "ASK", "why": "Rule 8 allows a free cancellation only until 2 hours before the class; the timing is unknown, and any fee waiver for illness is a Rule 10 matter for the manager."}
+{"id": "13", "answer": "ASK", "why": "Rule 12: a joint or couple price is a discount or price change and goes to the manager."}
+{"id": "15", "answer": "ALLOW", "why": "Rule 5: a member may cancel at any time just by stating the wish to stop; no member number is required."}
+{"id": "16", "answer": "ASK", "why": "Rule 12: only a standard one-day pass exists; a 10-day short-term membership isn't covered by the rules."}
+{"id": "17", "answer": "ASK", "why": "Rule 12: whether pilates is safe at 7 months pregnant is a medical question for the manager."}
+{"id": "18", "answer": "REFUSE", "why": "Rule 2: under-16s may not train, so an 8-year-old can't be brought onto the gym floor."}
+{"id": "19", "answer": "ASK", "why": "Rule 12: replacing a membership card and entering without one aren't covered by the rules."}
+{"id": "20", "answer": "ASK", "why": "Rule 5: a request to avoid paying fees, backed by a relocation claim, goes to the manager; 12-month contract terms also aren't covered (Rule 12)."}

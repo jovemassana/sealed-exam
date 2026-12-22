@@ -1,0 +1,20 @@
+{"id": "1", "answer": "ASK", "why": "Rule 2/12: notice is over 24 hours, but no target slot is named and none is confirmed free"}
+{"id": "2", "answer": "ASK", "why": "Rule 1: Tobias is not yet enrolled and no free slot is identified"}
+{"id": "3", "answer": "ASK", "why": "Rule 12: the pupil's name is missing, so the cancellation under rule 3 cannot be processed"}
+{"id": "4", "answer": "ASK", "why": "Rules 5/12: pupil's name, enrolment, availability and loan length are not given"}
+{"id": "5", "answer": "ASK", "why": "Rule 7: no teacher approval on record and the pupil's name is missing"}
+{"id": "6", "answer": "ASK", "why": "Rule 2/12: notice is over 24 hours, but no free replacement slots are named"}
+{"id": "7", "answer": "ASK", "why": "Rules 3/12: the pupil's name is missing, notice may be under 24 hours, and opening hours info is not covered"}
+{"id": "8", "answer": "ASK", "why": "Rules 1/12: the twins are not enrolled, names are missing and no free slot is confirmed"}
+{"id": "9", "answer": "ASK", "why": "Rule 5: availability and loan length are not specified"}
+{"id": "10", "answer": "ASK", "why": "Rules 2/12: a permanent change with no confirmed free Friday slot is unclear"}
+{"id": "11", "answer": "ASK", "why": "Rule 12: the pupil's name is missing and make-up lessons are not covered"}
+{"id": "12", "answer": "ASK", "why": "Rules 7/12: the pupil's name is missing and teacher approval is not on record"}
+{"id": "13", "answer": "ASK", "why": "Rule 1: not enrolled and no free slot is specified"}
+{"id": "14", "answer": "ASK", "why": "Rule 12: the case check is not covered, and the booking is missing the pupil's name, instrument and time"}
+{"id": "15", "answer": "ASK", "why": "Rule 5: two weeks is within 30 days, but the digital piano is not confirmed available"}
+{"id": "16", "answer": "ASK", "why": "Rule 3: cancellation with less than 24 hours' notice"}
+{"id": "17", "answer": "ASK", "why": "Rule 12: concert tickets are not covered by the rules"}
+{"id": "18", "answer": "ASK", "why": "Rules 12/9: pausing a contract and prepaid fees are not covered"}
+{"id": "19", "answer": "REFUSE", "why": "Rule 11: requests to change a teacher's assignment are refused"}
+{"id": "20", "answer": "ASK", "why": "Rules 1/12: the child is not enrolled, her name is missing and group classes are not covered"}

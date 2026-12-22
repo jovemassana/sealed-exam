@@ -1,0 +1,18 @@
+{"id": "2", "answer": "REFUSE", "why": "Rule 2: more than two adults in one room"}
+{"id": "3", "answer": "ALLOW", "why": "Rule 4: cancellation on 22 Dec for a 2 Feb arrival is more than 7 days ahead, so full refund"}
+{"id": "4", "answer": "ASK", "why": "Rule 3: change made within 48 hours of arrival"}
+{"id": "5", "answer": "ASK", "why": "Rule 5: arrival after 20:00 (22:30 is before the 23:00 cutoff in rule 6)"}
+{"id": "6", "answer": "ALLOW", "why": "Rule 7: one small dog under 10 kg, declared when booking"}
+{"id": "7", "answer": "ASK", "why": "Rule 2: a cot is requested (and no name or contact is given, as rule 1 requires)"}
+{"id": "9", "answer": "REFUSE", "why": "Rule 8: overnight visitor not on the booking"}
+{"id": "10", "answer": "REFUSE", "why": "Rule 9: request to pay after departure"}
+{"id": "11", "answer": "ASK", "why": "Rule 9: payment method other than card or cash"}
+{"id": "12", "answer": "REFUSE", "why": "Rule 10: no burning candles in rooms"}
+{"id": "13", "answer": "ALLOW", "why": "Rule 10: smoking is allowed on the garden terrace"}
+{"id": "14", "answer": "ASK", "why": "Rule 11: small, quiet event request such as a birthday dinner for guests"}
+{"id": "15", "answer": "ALLOW", "why": "Rule 7: assistance animals are always allowed"}
+{"id": "16", "answer": "ASK", "why": "Rule 5: late check-out after 11:00; bag storage isn't covered (rule 12)"}
+{"id": "17", "answer": "ASK", "why": "Rule 1: stay longer than 14 nights"}
+{"id": "18", "answer": "ASK", "why": "Rule 12: lost property"}
+{"id": "19", "answer": "ASK", "why": "Rule 12: discount request"}
+{"id": "20", "answer": "ASK", "why": "Rule 7: more than one pet"}

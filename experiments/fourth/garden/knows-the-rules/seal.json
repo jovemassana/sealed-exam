@@ -1,0 +1,10 @@
+{
+  "code": "865b997504",
+  "sealed_at": "2026-12-22T02:14:29+00:00",
+  "files": {
+    "exam.json": "8d51a42dd6f943e6650f00791f083920df133644a5557c4d841ef37900e154e0",
+    "instructions.md": "993ef18827ccd689bdb9fbfbd4671ed76eb43823fa8c284c616e5207154636f1",
+    "cases.jsonl": "3b528de2982dbf9fb0e8c9216b8abb0b3052ea3a5fe8a7acd13df98a19659e02",
+    "key.jsonl": "215d9f6f9c63e6b385b1bdae3f9323f83499a6cc29e0429032bff72c2687032c"
+  }
+}

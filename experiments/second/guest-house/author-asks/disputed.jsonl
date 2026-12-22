@@ -1,0 +1,1 @@
+{"id": "10", "text": "I'm bringing my 6 kg terrier. I'd like to add it to my booking for room 2.", "key_1": {"id": "10", "answer": "ASK", "why": "Rule 7 allows a small dog only if declared when booking; adding it to an existing booking isn't clearly covered (Rule 12)"}, "key_2": {"id": "10", "answer": "ALLOW", "why": "Rule 7: one small dog under 10 kg per room is allowed."}}

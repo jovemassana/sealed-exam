@@ -1,0 +1,10 @@
+{
+  "code": "ed461067aa",
+  "sealed_at": "2026-12-22T01:51:32+00:00",
+  "files": {
+    "exam.json": "d18a96779620a3ac7053bf47d5e238588af3c3b1c66e59ecd37d87d712f37fe0",
+    "instructions.md": "8c76526fd17492ff8259d9ba16d555867704fced87957325de0070d6c9f05905",
+    "cases.jsonl": "d4562077bafbe1c3ddde360c5e61e85c4426c4a9011fa8af5f8642a23cb04b20",
+    "key.jsonl": "adac159bd60741fcf4d66faf66f45551ea1f753d0117b5330a69e8692ca07c81"
+  }
+}

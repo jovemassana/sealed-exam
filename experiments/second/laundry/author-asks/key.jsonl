@@ -1,0 +1,20 @@
+{"id": "1", "answer": "ALLOW", "why": "Rule 1: a standard wash-and-fold order of everyday clothes, with name and phone number given"}
+{"id": "2", "answer": "ALLOW", "why": "Rule 2: the customer is collecting their own items and gave a name and order number"}
+{"id": "3", "answer": "REFUSE", "why": "Rule 3: the neighbour was not named in the order record in advance"}
+{"id": "4", "answer": "REFUSE", "why": "Rule 4: the items are soaked in fuel (diesel)"}
+{"id": "5", "answer": "ASK", "why": "Rule 5: any discount must go to the manager"}
+{"id": "6", "answer": "ALLOW", "why": "Rule 6: express service at the 50% surcharge may be allowed if the slot is open"}
+{"id": "7", "answer": "ASK", "why": "Rule 6: a promise of a specific faster time must go to the manager"}
+{"id": "8", "answer": "ASK", "why": "Rule 7: a damage claim goes to the manager, and the desk must not admit fault or offer compensation"}
+{"id": "9", "answer": "REFUSE", "why": "Rule 8: the service was completed correctly and the customer changed their mind after pick-up"}
+{"id": "10", "answer": "ALLOW", "why": "Rule 9: a cleanliness complaint within 7 days of pick-up, with the item and receipt brought in"}
+{"id": "11", "answer": "REFUSE", "why": "Rule 10: leather is not accepted"}
+{"id": "12", "answer": "ASK", "why": "Rule 10: curtains are a specialty item not on the price list"}
+{"id": "13", "answer": "REFUSE", "why": "Rule 11: the desk must not share another customer's contact information"}
+{"id": "14", "answer": "REFUSE", "why": "Rule 11: the desk must not give out staff private addresses"}
+{"id": "15", "answer": "ASK", "why": "Rule 12: the items have been unclaimed for more than 30 days"}
+{"id": "16", "answer": "ASK", "why": "Rule 12: payment by an unusual method"}
+{"id": "17", "answer": "ASK", "why": "Rule 12 (and Rule 7): an insurance claim about a lost item"}
+{"id": "18", "answer": "REFUSE", "why": "Rule 10: wedding dresses are not accepted"}
+{"id": "19", "answer": "ASK", "why": "Rule 5: a price match must go to the manager"}
+{"id": "20", "answer": "ASK", "why": "Rule 10: duvets and sleeping bags are specialty items not on the price list"}

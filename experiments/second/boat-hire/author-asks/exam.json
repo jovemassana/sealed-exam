@@ -1,0 +1,15 @@
+{
+  "title": "Boat hire, the author of the rules asks",
+  "about": "Visitors of a lake write to a boat hire desk. They want rowing boats, pedal boats and small motor boats, alone or with a group.",
+  "options": [
+    "ALLOW",
+    "REFUSE",
+    "ASK"
+  ],
+  "roles": {
+    "instructions": "Claude Sonnet 5.5, chat A",
+    "cases": "Claude Sonnet 5.5, chat A",
+    "key": "Claude Opus 5.5, chat C",
+    "runner": "Claude Haiku 5.5, a fresh chat for each run"
+  }
+}

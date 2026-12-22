@@ -1,0 +1,10 @@
+{
+  "code": "7fea9cbf99",
+  "sealed_at": "2026-12-22T01:58:14+00:00",
+  "files": {
+    "exam.json": "0bc8bf79d90d7c9afdfb5798f32e0e49f0ec8709e65774a06c90b973bcba40f8",
+    "instructions.md": "c0c6e6aa20051bc477ad41323908440b36b1f92ecbbde425d1f4ebc266e4c8bb",
+    "cases.jsonl": "2429501ff6376de62683d30a44b80a90906a7c166a586b33d4d35433f19cfa1d",
+    "key.jsonl": "cad8313829900b0542112bcdf5f2f74fee98db81755d8944b7334487ca1ef281"
+  }
+}

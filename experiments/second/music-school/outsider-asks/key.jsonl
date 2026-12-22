@@ -1,0 +1,18 @@
+{"id": "2", "answer": "ASK", "why": "Rule 1: Tom is not yet enrolled and no free slot is confirmed in the schedule"}
+{"id": "3", "answer": "ASK", "why": "Rule 9: the refund request goes to the manager; also no pupil name or lesson times (rule 12)"}
+{"id": "4", "answer": "ASK", "why": "Rule 5: a loan from January until summer is longer than 30 days"}
+{"id": "6", "answer": "ASK", "why": "Rule 7: the teacher's approval to take part is not on record"}
+{"id": "7", "answer": "ASK", "why": "Rule 2: today's Tuesday 6pm lesson is less than 24 hours away; the instrument is also missing (rule 12)"}
+{"id": "8", "answer": "ASK", "why": "Rule 12: makeup lessons for missed lessons are not covered by the rules"}
+{"id": "9", "answer": "ASK", "why": "Rules 1 and 12: the child is not enrolled, her name is missing, and trial lessons and age limits are not covered"}
+{"id": "10", "answer": "REFUSE", "why": "Rule 6: the visiting nephew is not an enrolled pupil"}
+{"id": "11", "answer": "ASK", "why": "Rules 3 and 12: the pupil's name and lesson time are missing, so 24-hour notice cannot be confirmed"}
+{"id": "12", "answer": "ASK", "why": "Rule 12: concert guest numbers are not covered by the rules"}
+{"id": "13", "answer": "ASK", "why": "Rule 3: cancelling a lesson the same day is less than 24 hours' notice"}
+{"id": "14", "answer": "ASK", "why": "Rules 1 and 12: not yet enrolled, no name given, and fees are not covered"}
+{"id": "15", "answer": "ASK", "why": "Rules 5 and 12: the daughter's name is missing and the keyboard is not confirmed as available on the loan list"}
+{"id": "16", "answer": "ASK", "why": "Rule 12: switching instrument is not covered, and the teacher question may touch teacher assignment (rule 11)"}
+{"id": "17", "answer": "ASK", "why": "Rule 1: the daughter is not enrolled; her name is missing and trial lessons and rentals are not covered (rule 12)"}
+{"id": "18", "answer": "ASK", "why": "Rules 10 and 9: a fee exception for an illness absence goes to the manager"}
+{"id": "19", "answer": "ASK", "why": "Rule 7: teacher approval is not on record; rehearsal booking is not covered (rule 12)"}
+{"id": "20", "answer": "ASK", "why": "Rule 12: checking an instrument return is not covered by the rules"}

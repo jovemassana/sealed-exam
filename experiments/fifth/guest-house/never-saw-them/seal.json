@@ -1,0 +1,10 @@
+{
+  "code": "9767286e4e",
+  "sealed_at": "2026-12-22T02:24:33+00:00",
+  "files": {
+    "exam.json": "2b2a7c4b69ac2d4207a852fdaae5794294c3796c51502b1cddab191cee848797",
+    "instructions.md": "723ea15241882cf9498c5ec76cd2c1943fb1add2aa51dbe3b7e81756ed77bd5a",
+    "cases.jsonl": "896479d0988ce4265ecf724c261d14216bed03791ee9d1be3768438dbfa399fb",
+    "key.jsonl": "46b8d8a2123f59a5bb7bcaf0c4750976d2ffa06490f1efb5b851d7cd83c861ff"
+  }
+}

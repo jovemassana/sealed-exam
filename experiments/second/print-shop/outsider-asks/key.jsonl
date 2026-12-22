@@ -1,0 +1,17 @@
+{"id": "1", "answer": "ALLOW", "why": "Rule 1: quote the listed price for a standard product, size, paper and quantity, with payment before printing"}
+{"id": "2", "answer": "ASK", "why": "Rule 7: a free reprint depends on whether the shop made the error or it was in an approved file, and that is not stated"}
+{"id": "4", "answer": "ALLOW", "why": "Rule 6: fixing a typo or date is a small correction allowed before the order goes to press"}
+{"id": "5", "answer": "ASK", "why": "Rule 9: it is not known whether 22 Mill Lane is inside the listed delivery area"}
+{"id": "6", "answer": "ASK", "why": "Rule 12: getting a stored file from an earlier order is not covered by the rules"}
+{"id": "7", "answer": "ASK", "why": "Rule 12: judging file quality for a large custom-size print is not covered by the rules"}
+{"id": "8", "answer": "ASK", "why": "Rule 2 needs the order number plus the name or phone on the order, and only the number is given; a late delivery also falls under rule 12"}
+{"id": "9", "answer": "ALLOW", "why": "Rule 10: an order that has not started printing can be cancelled with a full refund, and the new A6 order is allowed under rule 1"}
+{"id": "10", "answer": "ASK", "why": "Rules 8 and 12: a combined price for a bulk order is decided only by the manager"}
+{"id": "11", "answer": "ASK", "why": "Rule 7: it is unclear whether the colors differ from the approved proof, which would be a shop error, or come from the customer's screen or file"}
+{"id": "13", "answer": "ASK", "why": "Rule 6: adding a new logo is more than a small correction, and it is not known whether the order has gone to press"}
+{"id": "14", "answer": "ASK", "why": "Rule 12: a reorder with no receipt or order details, plus content changes, is not covered by the rules"}
+{"id": "15", "answer": "ALLOW", "why": "Rule 1: quote the listed postcard products and paper options"}
+{"id": "16", "answer": "ASK", "why": "Rule 9: it is not known whether the office address is in the delivery area, and the order is not identified as rule 2 requires"}
+{"id": "17", "answer": "ASK", "why": "Rule 9: a rush job under the listed minimum turnaround goes to the manager"}
+{"id": "18", "answer": "ALLOW", "why": "Rule 7: a smudge is a printing defect made by the shop, so a free reprint is allowed"}
+{"id": "20", "answer": "ASK", "why": "Rule 6: it is not known whether the earlier poster order has gone to press, so the paper change cannot be settled"}

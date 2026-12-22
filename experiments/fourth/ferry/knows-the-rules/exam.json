@@ -1,0 +1,15 @@
+{
+  "title": "Island ferry, the writer of the questions knows the rules",
+  "about": "Passengers write to the ticket desk of an island ferry. They want tickets, changes, refunds, or to take animals, cars and large things along.",
+  "options": [
+    "ALLOW",
+    "REFUSE",
+    "ASK"
+  ],
+  "roles": {
+    "instructions": "Claude Sonnet 5.5, chat A",
+    "cases": "Claude Sonnet 5.5, chat B (saw the rules)",
+    "key": "Claude Opus 5.5, chat D",
+    "runner": "Claude Haiku 5.5, a fresh chat for each run"
+  }
+}

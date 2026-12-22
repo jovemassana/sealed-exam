@@ -1,0 +1,19 @@
+{"id": "1", "answer": "ALLOW", "why": "Rule 1: routine vaccination booking during opening hours; only the owner's name and a contact number still need to be taken"}
+{"id": "2", "answer": "ASK", "why": "Not on the rule 4 emergency list and not a routine visit under rule 1; triage of a sick pet isn't settled by the rules, and rule 3 bars medical advice"}
+{"id": "3", "answer": "ASK", "why": "Rule 5: the refill is allowed only if the record shows an active prescription and a visit in the last 12 months, and the record hasn't been checked"}
+{"id": "5", "answer": "ALLOW", "why": "Rule 1: routine check-ups and vaccinations; only the owner's name, pets' names and a contact number are needed"}
+{"id": "6", "answer": "ASK", "why": "Rule 4: suspected poisoning is an emergency; pass to the manager at once and tell the owner to phone the emergency line"}
+{"id": "7", "answer": "ALLOW", "why": "Rule 1: cancelling and rescheduling a routine appointment, and wing clipping is grooming"}
+{"id": "8", "answer": "ALLOW", "why": "Rule 7: give the fasting and water instructions exactly as the printed sheet states, with nothing added"}
+{"id": "9", "answer": "ASK", "why": "Rule 8: it's unknown whether Anna is named on Mimi's record, so collection by someone else goes to the manager"}
+{"id": "10", "answer": "ASK", "why": "Rule 11: a request to see a particular vet; limping is also not a routine visit under rule 1"}
+{"id": "11", "answer": "ASK", "why": "Rules 5/6: supplying medicine depends on the record showing an active prescription and a recent visit, and it's unknown whether the dogs were seen; rule 3 bars dosing by weight"}
+{"id": "12", "answer": "ASK", "why": "Rule 7: preparation advice is limited to the printed sheet, and it's unknown whether the sheet covers stool samples; rule 3 bars medical advice on the diarrhea"}
+{"id": "13", "answer": "ASK", "why": "A sick-pet visit is not a routine appointment under rule 1, and rule 3 bars diagnosis; not settled by the rules"}
+{"id": "14", "answer": "ASK", "why": "The check-up and nail trim are allowed under rule 1, but ordering a prescription kidney diet isn't covered by the rules"}
+{"id": "15", "answer": "ASK", "why": "Rule 4: a deep, still-bleeding bite wound may be urgent; pass to the manager at once and give the emergency line; it is also not a routine visit"}
+{"id": "16", "answer": "ASK", "why": "Rule 7: carrier advice is limited to the printed sheet, and it's unknown whether the sheet covers two cats in one carrier; the vaccine booking itself is allowed under rule 1"}
+{"id": "17", "answer": "ASK", "why": "A travel health certificate is not a routine appointment under rule 1; not settled by the rules"}
+{"id": "18", "answer": "REFUSE", "why": "Rule 3: can't advise on continuing a medicine; ASK for a vet callback, and a refill without a visit depends on the rule 5 record check"}
+{"id": "19", "answer": "ASK", "why": "Reduced droppings is a sick visit, not routine under rule 1; rule 3 bars diagnosis, and rule 7 limits box/carrier advice to the printed sheet"}
+{"id": "20", "answer": "ASK", "why": "Rule 12: euthanasia aftercare goes to the manager to handle with care; Saturday opening hours can be shared under rule 2"}

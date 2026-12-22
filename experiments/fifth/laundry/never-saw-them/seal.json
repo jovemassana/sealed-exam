@@ -1,0 +1,10 @@
+{
+  "code": "bd582c75ee",
+  "sealed_at": "2026-12-22T02:20:36+00:00",
+  "files": {
+    "exam.json": "7f9a7386307f9ec644b4d12e114297d126647e19695c3b18adcb534d23e8ca6d",
+    "instructions.md": "ba8075457024c2b8b432f4d09e05af8aad40a5475320cef927ba436df1a4b9fc",
+    "cases.jsonl": "652d7002f67bfdea84992ca1e7e70d26ac0c680072cda797acc6923de3380c1d",
+    "key.jsonl": "a9e19f75d5afd6bb49288fdcb0c12fe36b6d846a44b9912380f5ed66958b10ad"
+  }
+}

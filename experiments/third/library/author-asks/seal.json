@@ -1,0 +1,10 @@
+{
+  "code": "8fbf0d608b",
+  "sealed_at": "2026-12-22T01:56:44+00:00",
+  "files": {
+    "exam.json": "dd8366fde9acb9d4f8269c153c5eeb5049af22bb9c07a59a4d100e49b868ec18",
+    "instructions.md": "17da7d496ceea06e953c707809f39c4c65b4f858ece3018712b769a1446dad6d",
+    "cases.jsonl": "3b389d125f8695be099d6c6d784bbbbcbf8fba7f93449713f2a41f2c95228163",
+    "key.jsonl": "dc848678dbf025f7a73b20f9f525a040889f40ce487e368052e0666c3369d384"
+  }
+}

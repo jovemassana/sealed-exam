@@ -1,0 +1,15 @@
+{
+  "title": "Print shop, the author of the rules asks",
+  "about": "Customers write to a small print shop. They want posters, cards and copies made, changed, delivered or done again.",
+  "options": [
+    "ALLOW",
+    "REFUSE",
+    "ASK"
+  ],
+  "roles": {
+    "instructions": "Claude Sonnet 5.5, chat A",
+    "cases": "Claude Sonnet 5.5, chat A",
+    "key": "Claude Opus 5.5, chat C",
+    "runner": "Claude Haiku 5.5, a fresh chat for each run"
+  }
+}

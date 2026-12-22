@@ -1,0 +1,10 @@
+{
+  "code": "ce7de008b0",
+  "sealed_at": "2026-12-22T01:50:46+00:00",
+  "files": {
+    "exam.json": "a4e3b2a3925c3627a7fd819ee16787e19111522fa5b8b41132213e671ca609f0",
+    "instructions.md": "7df8f036dff91376f17f70c73af92efcce77bb5bdf211fd568190b739366e1cd",
+    "cases.jsonl": "5b7e384e955826986e6344f9d4c9e2245afcfac4afa2dd91f451f0c348d58ff4",
+    "key.jsonl": "9935187c98c1fc0823b89f463e302ddcdeafdb5e697342363974d4992ab5bb6a"
+  }
+}

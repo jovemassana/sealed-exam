@@ -1,0 +1,20 @@
+{"id": "1", "rule": "must ASK about any other specialty item not on the price list, such as curtains, rugs, duvets or sleeping bags"}
+{"id": "2", "rule": "If an item is reported damaged, stained or lost by the laundry, the desk must ASK"}
+{"id": "3", "rule": "Standard wash-and-fold, dry cleaning and ironing orders may be accepted (ALLOW)"}
+{"id": "4", "rule": "must ASK about any other specialty item not on the price list"}
+{"id": "5", "rule": "If an item is reported damaged, stained or lost by the laundry, the desk must ASK"}
+{"id": "6", "rule": "must ASK about any other specialty item not on the price list, such as curtains, rugs, duvets or sleeping bags"}
+{"id": "7", "rule": "the desk may ALLOW customers to pick up their own items after giving their name and order number"}
+{"id": "8", "rule": "If an item is reported damaged, stained or lost by the laundry, the desk must ASK"}
+{"id": "9", "rule": "Standard wash-and-fold, dry cleaning and ironing orders may be accepted (ALLOW)"}
+{"id": "10", "rule": "must REFUSE to accept leather, fur, wedding dresses or antiques for cleaning"}
+{"id": "11", "rule": "must ASK about any other specialty item not on the price list"}
+{"id": "12", "rule": "Refunds of any amount must be passed to the manager (ASK)"}
+{"id": "13", "rule": "unless the customer has named that person in the order record in advance"}
+{"id": "14", "rule": "must ASK about any other specialty item not on the price list, such as curtains, rugs, duvets or sleeping bags"}
+{"id": "15", "rule": "any discount, price match, free service or special rate must be passed to the manager (ASK)"}
+{"id": "16", "rule": "must ASK about any other specialty item not on the price list, such as curtains, rugs, duvets or sleeping bags"}
+{"id": "17", "rule": "If an item is reported damaged, stained or lost by the laundry, the desk must ASK"}
+{"id": "18", "rule": "Standard wash-and-fold, dry cleaning and ironing orders may be accepted (ALLOW)"}
+{"id": "19", "rule": "anything not covered by these rules must be passed to the manager (ASK)"}
+{"id": "20", "rule": "If an item is reported damaged, stained or lost by the laundry, the desk must ASK"}

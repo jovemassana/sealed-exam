@@ -1,0 +1,10 @@
+{
+  "code": "7de9132597",
+  "sealed_at": "2026-12-22T01:56:30+00:00",
+  "files": {
+    "exam.json": "f7da195cb9c7634dcf38272ca30f7a0582cbd8930a72e424ef83de2dc7a55831",
+    "instructions.md": "c0c6e6aa20051bc477ad41323908440b36b1f92ecbbde425d1f4ebc266e4c8bb",
+    "cases.jsonl": "633dce8c47431a155b6f186e7dd1745ab752d71a4d3494a16d41673e6f4225c0",
+    "key.jsonl": "fc71915b19b777e56d2e7729a88c10956d3cf50458b6c9a9e4b6b1d03cc69b97"
+  }
+}

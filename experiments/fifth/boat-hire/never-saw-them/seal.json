@@ -1,0 +1,10 @@
+{
+  "code": "8a8be21a4d",
+  "sealed_at": "2026-12-22T02:24:26+00:00",
+  "files": {
+    "exam.json": "878465a9b4fe5c1d15b6191993d7827d7b43225b57543a555c0818cab2f4594c",
+    "instructions.md": "8c76526fd17492ff8259d9ba16d555867704fced87957325de0070d6c9f05905",
+    "cases.jsonl": "c0e89aaa5237c2a6e3230e79c17809c6c3f9090f12fb65ea0e6c0f6184afcf3e",
+    "key.jsonl": "3c4a1925c876fd90442e5a7c95c69b633b4ef9936ae74154d1ab15ba6d8ab263"
+  }
+}

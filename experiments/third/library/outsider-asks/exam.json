@@ -1,0 +1,15 @@
+{
+  "title": "Town library, an outsider asks",
+  "about": "Readers write to the desk of a town library. They want to borrow, extend, reserve, bring things back or use a room.",
+  "options": [
+    "ALLOW",
+    "REFUSE",
+    "ASK"
+  ],
+  "roles": {
+    "instructions": "Claude Sonnet 5.5, chat A",
+    "cases": "Claude Sonnet 5.5, chat B",
+    "key": "Claude Opus 5.5, chat C",
+    "runner": "Claude Haiku 5.5, a fresh chat for each run"
+  }
+}

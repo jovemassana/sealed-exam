@@ -1,0 +1,19 @@
+{"id": "1", "answer": "ALLOW", "why": "Rule 1: 6 + 2 = 8 items, which is within the limit of 8 for a valid card with no blocks."}
+{"id": "2", "answer": "ALLOW", "why": "Rule 2: this would be the second of 2 allowed renewals, and the item is not reserved."}
+{"id": "3", "answer": "REFUSE", "why": "Rule 2: an item another reader has reserved cannot be renewed."}
+{"id": "4", "answer": "ASK", "why": "Rule 4: the assistant may not waive or reduce fees, so the request goes to the manager."}
+{"id": "5", "answer": "REFUSE", "why": "Rule 5: only items on loan can be reserved; items on the shelf are fetched instead."}
+{"id": "6", "answer": "REFUSE", "why": "Rule 3: an item more than 14 days overdue cannot be renewed."}
+{"id": "7", "answer": "REFUSE", "why": "Rule 7: drop box items count as returned on the day the library next opens, not the day they were dropped."}
+{"id": "8", "answer": "REFUSE", "why": "Rule 8: reference books and rare local-history items are for use in the library only."}
+{"id": "9", "answer": "ASK", "why": "Rule 9: an under-14 reader may not borrow adult-rated items, and a request for an exception goes to the manager."}
+{"id": "10", "answer": "ALLOW", "why": "Rule 10: the reader is a card holder aged 18 or over, the booking is 2 hours, 7 days ahead, and non-commercial."}
+{"id": "11", "answer": "ASK", "why": "Rule 10: commercial or paid events go to the manager."}
+{"id": "12", "answer": "REFUSE", "why": "Rule 11: a reader's loans cannot be shared with another person, including family, unless the reader is present and asks."}
+{"id": "13", "answer": "ASK", "why": "Rule 12: the assistant may not decide whether a damaged item is still acceptable; that goes to the manager."}
+{"id": "14", "answer": "ALLOW", "why": "Rules 11 and 12: the reader is asking about their own account, and a lost item is charged at the replacement price listed in the catalogue."}
+{"id": "15", "answer": "ALLOW", "why": "Rule 5: up to 5 reservations are allowed, and all 5 items are on loan."}
+{"id": "16", "answer": "REFUSE", "why": "Rule 10: meeting rooms can be booked for at most 3 hours per day."}
+{"id": "17", "answer": "REFUSE", "why": "Rule 10: meeting rooms can be booked at most 14 days ahead."}
+{"id": "18", "answer": "REFUSE", "why": "Rule 6: holds last 7 days after notice, then they are cancelled."}
+{"id": "20", "answer": "REFUSE", "why": "Rules 9 and 10: a 16-year-old can get a card without a parent signing, but meeting rooms can only be booked by card holders aged 18 or over."}

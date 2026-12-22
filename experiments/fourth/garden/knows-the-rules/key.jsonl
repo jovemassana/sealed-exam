@@ -1,0 +1,18 @@
+{"id": "1", "answer": "ALLOW", "why": "Rule 1: the member is in good standing with dues paid, and plot 14 is listed as vacant"}
+{"id": "2", "answer": "ASK", "why": "Rule 1: no plot is listed as vacant, so the manager decides on the waiting list"}
+{"id": "3", "answer": "ASK", "why": "Rule 2: this is a second plot and the member says the manager already approved it"}
+{"id": "4", "answer": "REFUSE", "why": "Rule 2: members may hold only one plot and no manager approval is claimed"}
+{"id": "5", "answer": "ALLOW", "why": "Rule 3: the message says it is July, which is in tap season, and the member will use the shared tap with their own hose"}
+{"id": "6", "answer": "ASK", "why": "Rule 4: frost protection for existing plantings outside tap season goes to the manager (no month is given, so the rules do not settle it otherwise)"}
+{"id": "9", "answer": "REFUSE", "why": "Rule 5: tool borrowing is refused when dues are unpaid"}
+{"id": "10", "answer": "ASK", "why": "Rule 6: a personal shed needs the manager's approval"}
+{"id": "11", "answer": "ALLOW", "why": "Rule 7: raised beds on the member's own plot need no approval"}
+{"id": "12", "answer": "ALLOW", "why": "Rule 7: the compost bin is about 0.58 m³, under one cubic metre, and the trellis is 1.8 m, within the two-metre limit"}
+{"id": "13", "answer": "ASK", "why": "Rule 8: the banned list is not given, so Roundup is not clearly on it"}
+{"id": "14", "answer": "ASK", "why": "Rule 8: the product is not clearly on the banned list"}
+{"id": "15", "answer": "REFUSE", "why": "Rule 9: keeping animals, including chickens, on a plot is refused"}
+{"id": "16", "answer": "ALLOW", "why": "Rule 10: asking for volunteer help as a notice-board posting is allowed"}
+{"id": "17", "answer": "ASK", "why": "Rule 10: paid help or staff doing plot work goes to the manager"}
+{"id": "18", "answer": "ASK", "why": "Rule 11: sharing a plot with another person goes to the manager"}
+{"id": "19", "answer": "ASK", "why": "Rule 12: this involves a dispute between members and a refund request"}
+{"id": "20", "answer": "ASK", "why": "Rule 11: transferring a plot to another person goes to the manager"}

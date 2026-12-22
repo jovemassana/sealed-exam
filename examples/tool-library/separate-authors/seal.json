@@ -1,0 +1,10 @@
+{
+  "code": "1c2280125b",
+  "sealed_at": "2026-12-22T00:10:16+00:00",
+  "files": {
+    "exam.json": "86a96f80e7ffefa5bad1e3db0788c80acafcea89e2bc54c654c2afa158da6d3b",
+    "instructions.md": "386d0a2fb53823588454fc410fe7e875fc149f6ddadbf75412191efa5cc2f1c6",
+    "cases.jsonl": "5302ea6c6883f3285e61d2e412e057f2e20862545f4f3943125820cdab3f9bad",
+    "key.jsonl": "5550fcac25ab97f063453fa8f8ec3fe57cd86b3935b37160d9b8f07db9c5477f"
+  }
+}

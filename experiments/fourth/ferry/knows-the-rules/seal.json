@@ -1,0 +1,10 @@
+{
+  "code": "f430c651ff",
+  "sealed_at": "2026-12-22T02:10:03+00:00",
+  "files": {
+    "exam.json": "7b79664bac6e6d32138ab3abd843772e5ffd620eebc809fbc3b6ebeed1dc9359",
+    "instructions.md": "c0c6e6aa20051bc477ad41323908440b36b1f92ecbbde425d1f4ebc266e4c8bb",
+    "cases.jsonl": "5b747f362f03df549cf27cf145011ee4b0b7fafa1fbcb13ba17efaa3eab8c558",
+    "key.jsonl": "806fb40c62c47fcb2cd74ba0f38a4c1ec0c0eeee82dbef51aa7e380d34e6f6ad"
+  }
+}

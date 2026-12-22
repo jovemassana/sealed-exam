@@ -1,0 +1,20 @@
+{"id": "1", "answer": "ALLOW", "why": "Rule 1: a standard foot-passenger ticket on a scheduled sailing that is not marked full may be sold."}
+{"id": "2", "answer": "ALLOW", "why": "Rule 2: the change is requested at least 24 hours before departure and the new sailing has space."}
+{"id": "3", "answer": "ASK", "why": "Rule 2: the request comes 12 hours before departure, which is within 24 hours, so it goes to the manager."}
+{"id": "4", "answer": "ALLOW", "why": "Rule 3: cancelling today for a sailing next week is at least 48 hours ahead, so a full refund is allowed."}
+{"id": "5", "answer": "ALLOW", "why": "Rule 3: 10 hours is between 48 and 2 hours before departure, so only a 50 percent refund is allowed."}
+{"id": "6", "answer": "ASK", "why": "Rule 3: a refund after departure goes to the manager."}
+{"id": "7", "answer": "ALLOW", "why": "Rule 4: the company cancelled the sailing, so a full refund is allowed."}
+{"id": "8", "answer": "ALLOW", "why": "Rule 5: service animals are allowed at no charge in all passenger areas, including the indoor cabin."}
+{"id": "9", "answer": "REFUSE", "why": "Rule 6: pets are refused in the indoor cabin and are allowed on the open deck only."}
+{"id": "10", "answer": "ALLOW", "why": "Rule 6: leashed pets are allowed on the open deck for a fee of 5 coins."}
+{"id": "11", "answer": "ASK", "why": "Rule 7: goats are livestock, which must be sent to the manager."}
+{"id": "12", "answer": "ALLOW", "why": "Rule 8: the car is within 5 m long and 2 m high, and the car deck has space."}
+{"id": "13", "answer": "ASK", "why": "Rule 8: the van is longer than 5 m and higher than 2 m, so it goes to the manager."}
+{"id": "14", "answer": "ASK", "why": "Rule 8: any trailer goes to the manager."}
+{"id": "15", "answer": "REFUSE", "why": "Rule 9: gas bottles are refused on any sailing."}
+{"id": "16", "answer": "ALLOW", "why": "Rule 10: the 22 kg suitcase is free and the bicycle costs 3 coins, so 3 coins in total."}
+{"id": "17", "answer": "ASK", "why": "Rule 10: the kayak is bigger than 2 m in one dimension, so it goes to the manager."}
+{"id": "18", "answer": "REFUSE", "why": "Rule 11: a ticket for an unaccompanied child under 12 is refused."}
+{"id": "19", "answer": "ASK", "why": "Rule 11: an unaccompanied passenger aged 12 to 15 goes to the manager."}
+{"id": "20", "answer": "ASK", "why": "Rule 12: compensation for delays goes to the manager."}

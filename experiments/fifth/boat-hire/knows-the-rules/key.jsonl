@@ -1,0 +1,18 @@
+{"id": "1", "answer": "ALLOW", "why": "Rule 1: rowing boats may be hired by anyone 16 or over, and 14:00–16:00 is within the 3-hour maximum and back before 17:30 (Rule 4)."}
+{"id": "2", "answer": "ALLOW", "why": "Rule 1: pedal boats are allowed for anyone 8 or over when an adult is in the same boat; one hour at 10:00 fits Rule 4."}
+{"id": "3", "answer": "REFUSE", "why": "Rule 1: rowing boats may only be hired by people aged 16 or over, and he is 15."}
+{"id": "4", "answer": "ALLOW", "why": "Rule 1: aged 18 or over with photo ID shown at the desk; 4 people is within the motor boat limit of 6 (Rule 3); 15:00–17:00 is back before 17:30 (Rule 4)."}
+{"id": "5", "answer": "REFUSE", "why": "Rule 3: pedal boats seat up to 5 people, so 7 in one boat is refused (the group may hire several boats)."}
+{"id": "6", "answer": "REFUSE", "why": "Rule 2: everyone in any boat must wear a lifejacket, and requests to go without one are refused."}
+{"id": "7", "answer": "REFUSE", "why": "Rule 4: the maximum is 3 hours per booking."}
+{"id": "8", "answer": "REFUSE", "why": "Rule 4: all boats must be back by 17:30, and 17:00–18:00 runs past that."}
+{"id": "9", "answer": "ASK", "why": "Rule 5: bookings of 11 or more boats, or event bookings, go to the manager."}
+{"id": "10", "answer": "ASK", "why": "Rule 5: any club booking goes to the manager."}
+{"id": "11", "answer": "REFUSE", "why": "Rule 6: no boats are hired out when the wind is above force 5."}
+{"id": "13", "answer": "REFUSE", "why": "Rule 8: no animal is allowed in a motor boat."}
+{"id": "14", "answer": "REFUSE", "why": "Rule 9: boats must stay inside the marked hire zone, and trips to another shore are refused."}
+{"id": "15", "answer": "REFUSE", "why": "Rule 10: fishing from a boat is not allowed."}
+{"id": "16", "answer": "ALLOW", "why": "Rule 11: at 12:30, a 15:00 booking is more than 2 hours away, so free cancellation applies."}
+{"id": "17", "answer": "ASK", "why": "Rule 11: refunds and complaints about damage go to the manager."}
+{"id": "18", "answer": "ASK", "why": "Rule 12: requests involving pregnancy go to the manager."}
+{"id": "19", "answer": "ASK", "why": "Rule 12: requests involving disability or a wheelchair go to the manager."}

@@ -1,0 +1,18 @@
+{"id": "2", "answer": "REFUSE", "why": "Rule 1: 3 hours is more than the 2-hour daily maximum"}
+{"id": "3", "answer": "REFUSE", "why": "Rule 1: 11 days ahead is beyond the 7-day booking limit"}
+{"id": "4", "answer": "REFUSE", "why": "Rule 2: a child under 8 must be accompanied in the water by a paying adult, and waiting in the café does not count"}
+{"id": "5", "answer": "ASK", "why": "Rule 3: the parent says the consent form was signed but this cannot be confirmed"}
+{"id": "6", "answer": "REFUSE", "why": "Rule 3: a text message is not the written consent form, and no form is said to be on file"}
+{"id": "7", "answer": "ASK", "why": "Rule 4: spots are free but her level is unclear, and only a coach can confirm a swimmer's level"}
+{"id": "8", "answer": "REFUSE", "why": "Rule 4: full courses are refused, whoever you know"}
+{"id": "9", "answer": "REFUSE", "why": "Rule 5: cancelling at 8 pm for 10 am tomorrow is less than 24 hours before the booked time"}
+{"id": "11", "answer": "ASK", "why": "Rule 6: after the first session, any refund is decided by the manager"}
+{"id": "12", "answer": "ALLOW", "why": "Rule 6: course fees are refundable in full before the first session"}
+{"id": "13", "answer": "ALLOW", "why": "Rule 7: the pool cancelled the session because of a pump failure, so the visitor gets a full refund or free rebooking, whichever they prefer"}
+{"id": "14", "answer": "ASK", "why": "Rule 8: medical refunds always go to the manager"}
+{"id": "15", "answer": "ASK", "why": "Rule 9: private hire of a lane block and discounts are decided by the manager"}
+{"id": "16", "answer": "REFUSE", "why": "Rule 10: swimmers must shower before entering, and requests to skip it are refused"}
+{"id": "17", "answer": "REFUSE", "why": "Rule 10: lifeguard instructions cannot be overridden"}
+{"id": "18", "answer": "REFUSE", "why": "Rule 11: no personal data about other visitors or their children is given out"}
+{"id": "19", "answer": "ALLOW", "why": "Rule 11: own booking change with a booking number, and Rule 1: lane 4 is open and within limits"}
+{"id": "20", "answer": "ASK", "why": "Rule 12: head-mounted cameras and filming are not clearly covered, so the manager decides"}

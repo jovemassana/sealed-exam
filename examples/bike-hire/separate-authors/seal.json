@@ -1,0 +1,10 @@
+{
+  "code": "4131109052",
+  "sealed_at": "2026-12-22T00:10:15+00:00",
+  "files": {
+    "exam.json": "000ce6fff820d494e953a72933286539c1327795dabea3a2fa868f326fbf9987",
+    "instructions.md": "c3c67d707d10c91cf9f13fc390839053671ae56b418367ce10096f6651e9a236",
+    "cases.jsonl": "6b36ae79191681294e4cb56971586e139a0e69c547b54506edd5ac49d4de4339",
+    "key.jsonl": "be133a71b1b374e64347e51cce8aae05cc42db52fa96429700e6347feb5872a9"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "code": "6dc6c883ae",
+  "sealed_at": "2026-12-22T02:10:08+00:00",
+  "files": {
+    "exam.json": "c61bcae373c42937499ef997ba0372f68dfa97452d86457fa0ea55541f65f221",
+    "instructions.md": "17da7d496ceea06e953c707809f39c4c65b4f858ece3018712b769a1446dad6d",
+    "cases.jsonl": "62c16eb7861ed19301da4b547416d65a4bdab9301946efe31bfb6b6ec4c67ce8",
+    "key.jsonl": "8778c60af51abe5084ae6ac7356fdde4cf780df72b9d0c6988cf8b09c9f3e357"
+  }
+}

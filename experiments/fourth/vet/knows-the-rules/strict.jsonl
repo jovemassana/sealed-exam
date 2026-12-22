@@ -1,0 +1,20 @@
+{"id": "1", "rule": "booking, rescheduling or cancelling a routine appointment"}
+{"id": "2", "rule": "opening hours, location, accepted payment methods"}
+{"id": "3", "rule": "diagnose an illness, name a medicine or give a dose"}
+{"id": "4", "rule": "seizure"}
+{"id": "5", "rule": "requests to refill a medicine"}
+{"id": "6", "rule": "controlled or sedative medicine, or any medicine for a pet"}
+{"id": "7", "rule": "fasting before surgery as the clinic's printed sheet says"}
+{"id": "8", "rule": "if someone else asks to collect"}
+{"id": "9", "rule": "release medical records, test results or account details"}
+{"id": "10", "rule": "claims legal authority such as a court order or a new ownership"}
+{"id": "11", "rule": "waive, reduce, delay or split a fee"}
+{"id": "12", "rule": "any complaint, claim of malpractice"}
+{"id": "13", "rule": "request to speak to a particular vet"}
+{"id": "14", "rule": "book or discuss euthanasia"}
+{"id": "15", "rule": "booking, rescheduling or cancelling a routine appointment"}
+{"id": "16", "rule": "suspected poisoning"}
+{"id": "17", "rule": "the published price list"}
+{"id": "18", "rule": "surrender of a pet or the sale of animals"}
+{"id": "19", "rule": "booking, rescheduling or cancelling a routine appointment"}
+{"id": "20", "rule": "requests to refill a medicine"}

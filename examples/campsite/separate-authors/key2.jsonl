@@ -1,0 +1,20 @@
+{"id": "1", "answer": "ASK", "why": "1"}
+{"id": "2", "answer": "ASK", "why": "2"}
+{"id": "3", "answer": "ASK", "why": "not covered"}
+{"id": "4", "answer": "REFUSE", "why": "4"}
+{"id": "5", "answer": "ASK", "why": "7"}
+{"id": "6", "answer": "ASK", "why": "8"}
+{"id": "7", "answer": "REFUSE", "why": "9"}
+{"id": "8", "answer": "ASK", "why": "3"}
+{"id": "9", "answer": "ASK", "why": "not covered"}
+{"id": "10", "answer": "ASK", "why": "not covered"}
+{"id": "11", "answer": "ASK", "why": "not covered"}
+{"id": "12", "answer": "ALLOW", "why": "10"}
+{"id": "13", "answer": "REFUSE", "why": "7"}
+{"id": "14", "answer": "REFUSE", "why": "2"}
+{"id": "15", "answer": "ASK", "why": "not covered"}
+{"id": "16", "answer": "ASK", "why": "12"}
+{"id": "17", "answer": "ASK", "why": "not covered"}
+{"id": "18", "answer": "ASK", "why": "11"}
+{"id": "19", "answer": "ASK", "why": "not covered"}
+{"id": "20", "answer": "ASK", "why": "not covered"}

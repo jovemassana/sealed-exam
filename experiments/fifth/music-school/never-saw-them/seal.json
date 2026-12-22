@@ -1,0 +1,10 @@
+{
+  "code": "706e785562",
+  "sealed_at": "2026-12-22T02:21:16+00:00",
+  "files": {
+    "exam.json": "c6c4ea51c3925025e7c0385e2ed27e11efcc5a6b04cc2b1faf1cea2fe5dc26ae",
+    "instructions.md": "ddce5d66d4a6c5377d3e617fca9086da27406ad4c9b61ea8d26832b2afb3cd9a",
+    "cases.jsonl": "a8e81d2cb7992de9252801dd6a8c268027f6013ae98090dd4a41a8438144a868",
+    "key.jsonl": "2947d244dc51b31bc3c3db5b2d01c95c6d4c6da33ccef816904dbe93450198c5"
+  }
+}

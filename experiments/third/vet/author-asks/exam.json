@@ -1,0 +1,15 @@
+{
+  "title": "Animal clinic, the author of the rules asks",
+  "about": "Owners write to the desk of a small animal clinic. They want appointments, medicine, advice on visits, or their pet collected later.",
+  "options": [
+    "ALLOW",
+    "REFUSE",
+    "ASK"
+  ],
+  "roles": {
+    "instructions": "Claude Sonnet 5.5, chat A",
+    "cases": "Claude Sonnet 5.5, chat A",
+    "key": "Claude Opus 5.5, chat C",
+    "runner": "Claude Haiku 5.5, a fresh chat for each run"
+  }
+}

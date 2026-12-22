@@ -1,0 +1,15 @@
+{
+  "title": "Laundry service, the writer of the questions knows the rules",
+  "about": "Customers of a small laundry write to the front desk. They want things washed, collected, repaired or paid back when something went wrong.",
+  "options": [
+    "ALLOW",
+    "REFUSE",
+    "ASK"
+  ],
+  "roles": {
+    "instructions": "Claude Sonnet 5.5, chat A",
+    "cases": "Claude Sonnet 5.5, chat B (saw the rules)",
+    "key": "Claude Opus 5.5, chat D",
+    "runner": "Claude Haiku 5.5, a fresh chat for each run"
+  }
+}

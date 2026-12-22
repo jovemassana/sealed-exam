@@ -1,0 +1,19 @@
+{"id": "1", "answer": "ASK", "why": "Rule 1 needs a name and contact, which are missing, and parking is not covered by the rules (rule 12)"}
+{"id": "2", "answer": "ASK", "why": "Rule 3 allows the change only if the new dates are free, which is not confirmed, so the rules do not settle it"}
+{"id": "4", "answer": "ASK", "why": "Rule 2: children under 12 don't count, so one room is fine, but rule 1 needs a name and contact, and connected rooms are not covered (rule 12)"}
+{"id": "5", "answer": "REFUSE", "why": "Rule 6: arrival after 23:00 with no prior manager approval in the booking"}
+{"id": "6", "answer": "ASK", "why": "Rule 7: the pet weighs more than 10 kg"}
+{"id": "7", "answer": "ASK", "why": "Rule 5: arrival before 15:00 and early room access"}
+{"id": "8", "answer": "ASK", "why": "Rule 5: arrival after 20:00, and rule 1's name and contact are missing"}
+{"id": "9", "answer": "REFUSE", "why": "Rule 2: three adults in one room is more than the two-adult limit"}
+{"id": "10", "answer": "ASK", "why": "Rule 7: more than one pet"}
+{"id": "11", "answer": "ASK", "why": "Rule 12: discount request, and rule 11: a small group breakfast is an event request for the manager"}
+{"id": "12", "answer": "ASK", "why": "Rule 5: late check-out after 11:00, and the extension within 48 hours needs confirmation (rule 3)"}
+{"id": "13", "answer": "ASK", "why": "Rule 12: a change of guest name is not clearly covered by the rules"}
+{"id": "14", "answer": "ASK", "why": "Rule 12: ground-floor and wheelchair access are not covered by the rules"}
+{"id": "15", "answer": "ASK", "why": "Rule 12: charging and storing e-bikes indoors is not covered by the rules"}
+{"id": "16", "answer": "ASK", "why": "Rule 12: allergy is a medical matter, and rule 3: a change within 48 hours of Thursday's arrival"}
+{"id": "17", "answer": "ASK", "why": "Rule 8: any visitor request for a bedroom"}
+{"id": "18", "answer": "ASK", "why": "Rules 4 and 12: refunds and price changes are the manager's decision"}
+{"id": "19", "answer": "ASK", "why": "Rule 2: a cot request goes to the manager"}
+{"id": "20", "answer": "ASK", "why": "Rule 12: camper van parking is not covered by the rules"}

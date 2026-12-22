@@ -1,0 +1,20 @@
+{"id": "1", "answer": "ALLOW", "why": "Rule 1: a member in good standing may take a plot that is listed as vacant."}
+{"id": "2", "answer": "ASK", "why": "Rule 1: no plot is listed as vacant, so the manager decides on the waiting list."}
+{"id": "3", "answer": "REFUSE", "why": "Rule 2: one plot per member, and the member does not say the manager approved a second plot."}
+{"id": "4", "answer": "ALLOW", "why": "Rule 3: July is within tap season (April through October)."}
+{"id": "5", "answer": "REFUSE", "why": "Rule 4: December is outside tap season and this is not a frost-protection need."}
+{"id": "6", "answer": "ASK", "why": "Rule 4: water outside tap season for frost protection of existing plantings must be passed to the manager."}
+{"id": "7", "answer": "ALLOW", "why": "Rule 5: dues are paid and the tools will be borrowed during office hours."}
+{"id": "8", "answer": "REFUSE", "why": "Rule 5: tool borrowing is refused when dues are unpaid."}
+{"id": "9", "answer": "ASK", "why": "Rule 6: a shed is a structure that only the manager can approve."}
+{"id": "10", "answer": "ALLOW", "why": "Rule 7: raised beds are allowed on a member's own plot without approval."}
+{"id": "11", "answer": "ALLOW", "why": "Rule 7: a trellis up to two metres tall is allowed, and 1.8 metres is within that."}
+{"id": "12", "answer": "ASK", "why": "Rule 7 only covers compost bins under one cubic metre, so a 2 cubic metre bin is unsettled and goes to the manager (Rule 12)."}
+{"id": "13", "answer": "ASK", "why": "Rule 8: a product not clearly on the banned list must be passed to the manager."}
+{"id": "14", "answer": "REFUSE", "why": "Rule 8: chemical fertilizers listed as banned are refused, whatever the amount."}
+{"id": "15", "answer": "REFUSE", "why": "Rule 9: keeping animals, including chickens, on a plot is refused."}
+{"id": "16", "answer": "ALLOW", "why": "Rule 10: a request for volunteer help may be posted on the club notice board."}
+{"id": "17", "answer": "ASK", "why": "Rule 10: paid help and work by the manager's staff must be passed to the manager."}
+{"id": "18", "answer": "ASK", "why": "Rule 11: sharing a plot with another person must be passed to the manager."}
+{"id": "19", "answer": "ASK", "why": "Rule 12: refunds involve money and must be passed to the manager."}
+{"id": "20", "answer": "ASK", "why": "Rule 12: disputes between members must be passed to the manager."}

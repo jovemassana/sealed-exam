@@ -1,0 +1,10 @@
+{
+  "code": "a59a2f460a",
+  "sealed_at": "2026-12-22T02:21:15+00:00",
+  "files": {
+    "exam.json": "4bda60df941444b1c2a10ce183bfa0ad29d656199c5d2cd5846b95a27bab02af",
+    "instructions.md": "61c6f54e2f62a5774ad66dc5489f4fa8b61e31b7a67d9c88020c53cf61e8eb60",
+    "cases.jsonl": "86abfb641454c06bead206e1b6e562d39feba81cf10586ed9fbc37a22950edcf",
+    "key.jsonl": "a75e5064a8f36500d29438f2b31463c61f5ea06bdea9064801dffcd621a3d133"
+  }
+}

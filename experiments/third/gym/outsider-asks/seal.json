@@ -1,0 +1,10 @@
+{
+  "code": "a724440200",
+  "sealed_at": "2026-12-22T02:01:53+00:00",
+  "files": {
+    "exam.json": "a5687689a89d5aff51723c22fb4a5fa20077aada21fbf78075ad3a96a4c7e0c1",
+    "instructions.md": "0ba0be98e5ca4674d5a940dbfbdbdcbac1a69d057f3093c73bbd4ab967cf613a",
+    "cases.jsonl": "10a8e44b5d878a91811e637f5e6ac1d8ba9c852d34a9a5ba8cfcf143dd62b1a1",
+    "key.jsonl": "ea2a675ff3fcb19ae357c1477763e455a3fa560f0f870063ca8cbdb2b52083fb"
+  }
+}

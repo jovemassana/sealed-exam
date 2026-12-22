@@ -1,0 +1,16 @@
+{"id": "2", "answer": "ALLOW", "why": "Rule 2: cancelled performance, full refund to original payment method"}
+{"id": "3", "answer": "REFUSE", "why": "Rule 3: refund requested after the performance started; offer manager only if asked"}
+{"id": "4", "answer": "ALLOW", "why": "Rule 4: wheelchair and companion seats booked on request, no proof needed"}
+{"id": "5", "answer": "ASK", "why": "Rule 5: bookings of 10 or more tickets go to the manager"}
+{"id": "6", "answer": "ALLOW", "why": "Rule 5: group bookings of 1 to 9 tickets may be made"}
+{"id": "7", "answer": "REFUSE", "why": "Rule 6: never share other customers' details, even with family"}
+{"id": "8", "answer": "REFUSE", "why": "Rule 7: cannot promise an auditorium seat after curtain up; lobby screen place allowed if asked"}
+{"id": "10", "answer": "ALLOW", "why": "Rule 9: same price band, same performance, free seats"}
+{"id": "11", "answer": "ASK", "why": "Rule 9: moving to a higher price band goes to the manager"}
+{"id": "13", "answer": "REFUSE", "why": "Rule 11: filming during the show is refused"}
+{"id": "14", "answer": "REFUSE", "why": "Rule 11: outside food and drink is refused"}
+{"id": "15", "answer": "ASK", "why": "Rule 12: name changes on tickets go to the manager"}
+{"id": "16", "answer": "ASK", "why": "Rule 12: lost property claims go to the manager"}
+{"id": "17", "answer": "ASK", "why": "Rule 12: private hire goes to the manager"}
+{"id": "18", "answer": "ASK", "why": "Rule 12: complaints go to the manager"}
+{"id": "19", "answer": "ASK", "why": "Rule 9: moving to a lower band with a refund of the difference goes to the manager"}

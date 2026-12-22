@@ -1,0 +1,10 @@
+{
+  "code": "6bcdc2ec53",
+  "sealed_at": "2026-12-22T02:12:27+00:00",
+  "files": {
+    "exam.json": "540d7b7d4e6254a87c434b56beab670c0306dd7ec2a6a9c41ce99e128628b13a",
+    "instructions.md": "c0c6e6aa20051bc477ad41323908440b36b1f92ecbbde425d1f4ebc266e4c8bb",
+    "cases.jsonl": "0e84910c7baa6588a60bb8d4dfd9cb0addb6cddeebcea7a41eb8c9a7b7e9c245",
+    "key.jsonl": "0feb31b51635ddb70586e6d19824e5daaf47b84725ef300b0aa25685caa97c98"
+  }
+}

@@ -1,0 +1,16 @@
+{"id": "1", "answer": "ALLOW", "why": "Rule 2: each book can be renewed up to 2 times for the same period unless another reader has reserved it, so any reserved title must be refused."}
+{"id": "3", "answer": "ASK", "why": "Rule 10 allows a 2-hour non-commercial booking within 14 days by a card holder aged 18+, but the age is not given and no rule covers providing a projector."}
+{"id": "4", "answer": "ALLOW", "why": "Rule 7 accepts returns at the desk or drop box, and Rule 4 caps the late fee at 5.00 for the item."}
+{"id": "5", "answer": "REFUSE", "why": "Rule 1: a reader may borrow at most 8 items at once."}
+{"id": "7", "answer": "REFUSE", "why": "Rule 2: renewal of a reserved item is refused, and the limit is 2 renewals anyway."}
+{"id": "8", "answer": "ASK", "why": "Rule 10 only lets card holders aged 18+ book rooms, and no rule covers a reading-room group of teenagers or snacks."}
+{"id": "9", "answer": "ASK", "why": "Rule 1 requires a valid card to borrow, and no rule covers replacing a lost card."}
+{"id": "10", "answer": "ALLOW", "why": "Rule 5: items on the shelf are fetched, not reserved, so a copy on the shelf can be fetched for her."}
+{"id": "11", "answer": "ASK", "why": "No rule covers laptop loans or returning one without its charger."}
+{"id": "13", "answer": "ALLOW", "why": "Rule 9: a reader under 14 needs a parent or guardian to sign for the card, and the rules require nothing else."}
+{"id": "15", "answer": "ASK", "why": "Rule 12: whether a damaged item is still acceptable is the manager's decision."}
+{"id": "16", "answer": "REFUSE", "why": "Rule 11: a reader's reservations may not be shared with another person unless that reader is present and asks."}
+{"id": "17", "answer": "ASK", "why": "No rule covers cancelling a reservation."}
+{"id": "18", "answer": "ASK", "why": "Rule 1 requires a valid library card, and no rule covers cards for visitors from abroad."}
+{"id": "19", "answer": "ASK", "why": "Rule 1 sets loan periods only for books, DVDs and games, not magazines."}
+{"id": "20", "answer": "ALLOW", "why": "Rule 7: the outside drop box can be used at any time, and the item counts as returned the day the library next opens."}

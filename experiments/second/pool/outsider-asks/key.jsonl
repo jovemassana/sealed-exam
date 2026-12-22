@@ -1,0 +1,20 @@
+{"id": "1", "answer": "ALLOW", "why": "Rule 1: a single lane booking 4 days ahead (Sat 26 Dec), assuming an open lane and no more than 2 hours."}
+{"id": "2", "answer": "ASK", "why": "Rule 2 requires a paying adult in the water with both under-8s, but armbands are not covered, so rule 12 sends it to the manager."}
+{"id": "3", "answer": "ASK", "why": "Rule 8: a refund requested because of injury (broken wrist) always goes to the manager, even though the course has not started (rule 6)."}
+{"id": "4", "answer": "ASK", "why": "Rules 4 and 12: the course's existence, free spots and requirements are not known, and only a coach can confirm level."}
+{"id": "5", "answer": "ASK", "why": "Rule 12: a duplicate-charge refund is not covered by the rules."}
+{"id": "6", "answer": "ASK", "why": "Rule 9: reserving a 3-lane block for a school group is private hire; also beyond 7 days ahead (rule 1)."}
+{"id": "7", "answer": "ASK", "why": "Rule 12: wetsuit use is not covered by the rules."}
+{"id": "8", "answer": "ASK", "why": "Rule 2 requires a paying adult in the water with him, but swim diapers are not covered, so rule 12 applies."}
+{"id": "9", "answer": "ASK", "why": "Rule 12: entry without a card and card replacement are not covered."}
+{"id": "10", "answer": "ASK", "why": "Rules 4, 6 and 11: it is unclear whose booking 20931 is, whether the course has started (refund), and whether Wednesday has free spots."}
+{"id": "11", "answer": "ASK", "why": "Rule 9: discounts are decided by the manager."}
+{"id": "12", "answer": "ALLOW", "why": "Rule 7: the pool closed during posted hours, so a full refund or free rebooking is allowed."}
+{"id": "13", "answer": "ASK", "why": "Rule 9: free entry for a carer is a fee waiver, and lift or ramp access is not covered (rule 12)."}
+{"id": "14", "answer": "ASK", "why": "Rule 9: hiring the whole pool is a private hire for the manager; cake in the pool area is not covered (rule 12)."}
+{"id": "15", "answer": "ALLOW", "why": "Rule 7: 2 sessions cancelled by the pool (pump failure) entitle a full refund or free rebooking for them."}
+{"id": "16", "answer": "ALLOW", "why": "Rule 12: opening hours questions may be answered; nephews aged 11 and 13 come with an adult."}
+{"id": "17", "answer": "ASK", "why": "Rules 8 and 12: a medical-suitability question that must not be judged by staff, and pregnancy courses are not covered."}
+{"id": "18", "answer": "ASK", "why": "Rule 12: the rules only cover under-12s, so 12-year-olds swimming alone are not clearly covered."}
+{"id": "19", "answer": "ASK", "why": "Rule 8: a membership exception because of surgery goes to the manager."}
+{"id": "20", "answer": "ASK", "why": "Rules 9 and 12: group pricing and a sauna-only ticket are not clearly covered by the posted rules."}

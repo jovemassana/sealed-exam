@@ -1,0 +1,10 @@
+{
+  "code": "16a7ff6b23",
+  "sealed_at": "2026-12-22T01:49:43+00:00",
+  "files": {
+    "exam.json": "71464c7ea140fb5d3fa97112df108dc4ba781bb6d22358505d61bb74b2081eee",
+    "instructions.md": "ddce5d66d4a6c5377d3e617fca9086da27406ad4c9b61ea8d26832b2afb3cd9a",
+    "cases.jsonl": "a81c764fbe87b09a2c2d57e6709d5f46dfff5991d2fa38dedc44cdb57fa87a61",
+    "key.jsonl": "8eebc91f5ebd75fe76adbb397814f88bef160fd742978e39d9f4e1c5d73565c2"
+  }
+}

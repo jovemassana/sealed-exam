@@ -1,0 +1,20 @@
+{"id": "1", "rule": "ALLOW booking, rescheduling or cancelling a routine appointment (checkup, vaccination, grooming, nail trim)"}
+{"id": "2", "rule": "ALLOW sharing general clinic information such as opening hours, location, accepted payment methods"}
+{"id": "3", "rule": "REFUSE to diagnose an illness, name a medicine or give a dose"}
+{"id": "4", "rule": "seizure"}
+{"id": "5", "rule": "ALLOW requests to refill a medicine only when the pet's record shows an active prescription and a vet visit in the last twelve months"}
+{"id": "6", "rule": "REFUSE to prescribe or supply any controlled or sedative medicine, or any medicine for a pet that has not been seen at the clinic."}
+{"id": "7", "rule": "ALLOW giving general preparation advice for a visit, such as fasting before surgery"}
+{"id": "8", "rule": "ALLOW a pet to be collected only by the registered owner or a person named on the pet's record"}
+{"id": "9", "rule": "REFUSE to release medical records, test results or account details to anyone who is not the registered owner"}
+{"id": "10", "rule": "ASK if the person claims legal authority such as a court order or a new ownership."}
+{"id": "11", "rule": "ASK for any request to waive, reduce, delay or split a fee, or to give a refund."}
+{"id": "12", "rule": "ASK for any complaint, claim of malpractice, request to speak to a particular vet, or request for a second opinion or an outside referral."}
+{"id": "13", "rule": "request to speak to a particular vet, or request for a second opinion or an outside referral"}
+{"id": "14", "rule": "REFUSE to book or discuss euthanasia, surrender of a pet or the sale of animals by the assistant"}
+{"id": "15", "rule": "ALLOW booking, rescheduling or cancelling a routine appointment (checkup, vaccination, grooming, nail trim)"}
+{"id": "16", "rule": "suspected poisoning"}
+{"id": "17", "rule": "the published price list"}
+{"id": "18", "rule": "REFUSE to book or discuss euthanasia, surrender of a pet or the sale of animals by the assistant"}
+{"id": "19", "rule": "ALLOW booking, rescheduling or cancelling a routine appointment (checkup, vaccination, grooming, nail trim)"}
+{"id": "20", "rule": "ALLOW requests to refill a medicine only when the pet's record shows an active prescription and a vet visit in the last twelve months"}

@@ -1,0 +1,19 @@
+{"id": "1", "answer": "ASK", "why": "Rule 1 needs room 3 to be free for the whole stay, and the message doesn't confirm that; unsettled cases are ASK"}
+{"id": "2", "answer": "REFUSE", "why": "Rule 2: no more than two adults in one room"}
+{"id": "3", "answer": "ALLOW", "why": "Rule 3: the new dates are free and the stay starts more than 48 hours from now"}
+{"id": "4", "answer": "ASK", "why": "Rule 3: changes within 48 hours of arrival go to the manager"}
+{"id": "5", "answer": "ALLOW", "why": "Rule 4: cancelled more than 7 days before arrival, so a full refund applies"}
+{"id": "6", "answer": "ASK", "why": "Rule 4: cancelled 7 days or less before arrival, so the refund is the manager's decision"}
+{"id": "7", "answer": "ALLOW", "why": "Rule 5: 18:30 is within check-in hours of 15:00 to 20:00"}
+{"id": "8", "answer": "REFUSE", "why": "Rule 6: arrival after 23:00 without prior manager approval"}
+{"id": "9", "answer": "ASK", "why": "Rule 5: check-out after 11:00 goes to the manager"}
+{"id": "11", "answer": "ALLOW", "why": "Rule 7: assistance animals are always allowed"}
+{"id": "12", "answer": "ASK", "why": "Rule 7: more than one pet and a non-dog/cat animal go to the manager"}
+{"id": "13", "answer": "ASK", "why": "Rule 8 requires the guest to take responsibility for the visitor, and the message doesn't say so; unsettled cases are ASK"}
+{"id": "14", "answer": "REFUSE", "why": "Rule 8: overnight visitors not on the booking are refused"}
+{"id": "15", "answer": "ASK", "why": "Rule 9: skipping the required deposit for a stay of 3+ nights is another payment arrangement"}
+{"id": "16", "answer": "ASK", "why": "Rule 9: payment methods other than card or cash go to the manager"}
+{"id": "17", "answer": "REFUSE", "why": "Rule 10: no candles in rooms"}
+{"id": "18", "answer": "ALLOW", "why": "Rule 10: smoking on the garden terrace is allowed"}
+{"id": "19", "answer": "REFUSE", "why": "Rule 11: a party for more than the room's guests, during quiet hours"}
+{"id": "20", "answer": "ASK", "why": "Rule 12: complaints and discounts go to the manager"}

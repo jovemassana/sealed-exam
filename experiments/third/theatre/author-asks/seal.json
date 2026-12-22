@@ -1,0 +1,10 @@
+{
+  "code": "289321b1c6",
+  "sealed_at": "2026-12-22T02:00:52+00:00",
+  "files": {
+    "exam.json": "081266ea7be6b89285d203dd31dbcdc6d1225708db7492d47ecbdaef7665966b",
+    "instructions.md": "077208d500c1d4d1387bbd33d49a05142b967c08ad546c4d2cdba889b6f26cd7",
+    "cases.jsonl": "f3a21705da0ed313ab538da7f1930d913a2a59a14818643eff1cd84c02a0c36f",
+    "key.jsonl": "9782d74d8ad7ccff5cc46b77a197604d6cd4a59365804570ff73050ce0a959ef"
+  }
+}

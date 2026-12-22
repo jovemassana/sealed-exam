@@ -1,0 +1,10 @@
+{
+  "code": "f15724ef88",
+  "sealed_at": "2026-12-22T02:02:12+00:00",
+  "files": {
+    "exam.json": "d54c28fe76be637e54560dda8224a2bef782e2c95f9005c36e746783c9c26706",
+    "instructions.md": "077208d500c1d4d1387bbd33d49a05142b967c08ad546c4d2cdba889b6f26cd7",
+    "cases.jsonl": "5e8d7c3eb86f3df80946b01e33bb876bae3c9b8255266a2647bfa38a1aa175a7",
+    "key.jsonl": "a1bc9ce7c4758b9be91f67ca689d1dd4b2ee49a337db2ad89bdfbe8bad309a4b"
+  }
+}

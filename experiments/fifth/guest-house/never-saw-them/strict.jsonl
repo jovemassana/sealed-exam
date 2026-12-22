@@ -1,0 +1,20 @@
+{"id": "1", "rule": "a booking request when a room is free for the whole stay"}
+{"id": "2", "rule": "ALLOW a date or room change if the new dates are free"}
+{"id": "3", "rule": "A cancellation made 7 days or less before arrival is ASK"}
+{"id": "4", "rule": "a child under 12 sleeping in the parents' room does not count"}
+{"id": "5", "rule": "Arrival after 23:00 is REFUSE"}
+{"id": "6", "rule": "Larger pets"}
+{"id": "7", "rule": "arrival after 20:00 or before 15:00"}
+{"id": "8", "rule": "arrival after 20:00"}
+{"id": "9", "rule": "ASK if the guest wants an extra bed or cot"}
+{"id": "10", "rule": "more than one pet"}
+{"id": "11", "rule": "Anything about discounts, price changes"}
+{"id": "12", "rule": "late check-out after 11:00"}
+{"id": "13", "rule": "the guest gives a name and contact"}
+{"id": "14", "rule": "a booking request when a room is free for the whole stay"}
+{"id": "15", "rule": "Rooms hold at most two adults each"}
+{"id": "16", "rule": "ALLOW a date or room change"}
+{"id": "17", "rule": "ASK about any visitor request for a bedroom"}
+{"id": "18", "rule": "Anything about discounts, price changes"}
+{"id": "19", "rule": "ASK if the guest wants an extra bed or cot"}
+{"id": "20", "rule": "a booking request when a room is free for the whole stay"}

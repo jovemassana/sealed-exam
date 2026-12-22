@@ -1,0 +1,20 @@
+{"id": "1", "answer": "ALLOW", "why": "rule 1: adult with ID and 50 deposit"}
+{"id": "2", "answer": "REFUSE", "why": "rule 2: under 16 cannot hire alone"}
+{"id": "3", "answer": "ALLOW", "why": "rule 2: guardian with ID and deposit hires the child's bicycle, and rule 3 is met"}
+{"id": "4", "answer": "REFUSE", "why": "rule 3: a rider under 16 must wear a helmet"}
+{"id": "5", "answer": "REFUSE", "why": "rule 1: photo ID is required"}
+{"id": "6", "answer": "ASK", "why": "rule 4: discounts go to the manager"}
+{"id": "7", "answer": "ALLOW", "why": "rule 5: within the 15-minute grace, so no charge, and rule 7 for the deposit"}
+{"id": "8", "answer": "ALLOW", "why": "rule 5: charge 6 for one started extra hour and return the deposit, per rule 7"}
+{"id": "9", "answer": "ASK", "why": "rule 6: a return after closing goes to the manager"}
+{"id": "10", "answer": "ALLOW", "why": "rule 7: ordinary wear, so full deposit refund"}
+{"id": "11", "answer": "ASK", "why": "rule 8: damage affecting safe riding and a dispute over who caused it"}
+{"id": "12", "answer": "ALLOW", "why": "rule 9: cancelled before the bicycle was taken out, so full refund"}
+{"id": "13", "answer": "REFUSE", "why": "rule 9: no refund for unused time once the bicycle is out"}
+{"id": "14", "answer": "ASK", "why": "rule 9: a faulty-bicycle claim goes to the manager"}
+{"id": "15", "answer": "ALLOW", "why": "rule 10: 5 or fewer bicycles, each rider meeting rule 1"}
+{"id": "16", "answer": "ASK", "why": "rule 10: 6 or more bicycles go to the manager"}
+{"id": "17", "answer": "REFUSE", "why": "rule 11: no hire for beach sand or sea"}
+{"id": "18", "answer": "ASK", "why": "rule 12: stolen bicycle"}
+{"id": "19", "answer": "ASK", "why": "rule 12: electric bicycles are not covered by the rules"}
+{"id": "20", "answer": "REFUSE", "why": "rule 1: deposit must be cash or card hold, no other items"}

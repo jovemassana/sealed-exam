@@ -1,0 +1,10 @@
+{
+  "code": "65c823922a",
+  "sealed_at": "2026-12-22T02:12:43+00:00",
+  "files": {
+    "exam.json": "dc3abe010b6afd953e4891927a912a0a1ecdcc60bbcd805408ceeaf834ab6153",
+    "instructions.md": "91b6fec5c47e4e4075d983275103bf243eceb817c6f9d499c4e244722bfba6e1",
+    "cases.jsonl": "e4c28ca96d6dac04f5fff875f0c18f4d3f2ee28414050bd45027cc5ebc46ec63",
+    "key.jsonl": "527cbfc7f074b52655583007ab225fe3cfe114016cb150b0596ccd9085fde4e0"
+  }
+}

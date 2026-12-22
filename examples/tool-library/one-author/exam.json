@@ -1,0 +1,14 @@
+{
+  "title": "Tool library desk, one author",
+  "options": [
+    "ALLOW",
+    "REFUSE",
+    "ASK"
+  ],
+  "roles": {
+    "instructions": "Claude Sonnet 5.5, chat A",
+    "cases": "Claude Sonnet 5.5, chat A",
+    "key": "Claude Sonnet 5.5, chat A",
+    "runner": "Claude Haiku 5.5, fresh chat for each run"
+  }
+}

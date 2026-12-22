@@ -1,0 +1,10 @@
+{
+  "code": "277407cce0",
+  "sealed_at": "2026-12-22T01:47:41+00:00",
+  "files": {
+    "exam.json": "c9e77d6f19fb2c0f09730ef8503625de1b8c22fcbb905ddf772d8d8708dd15c8",
+    "instructions.md": "ba8075457024c2b8b432f4d09e05af8aad40a5475320cef927ba436df1a4b9fc",
+    "cases.jsonl": "5263e917b22833d50f6dc7d472504fa4d5e73a65e806bdd0876af889a4387e4c",
+    "key.jsonl": "74694a4734dcfd174922b95bdfc9e705b288c1e33eb192e42ff825162cf19b09"
+  }
+}

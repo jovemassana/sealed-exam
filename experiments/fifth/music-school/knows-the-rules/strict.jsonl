@@ -1,0 +1,20 @@
+{"id": "1", "rule": "Move a lesson to another free slot"}
+{"id": "2", "rule": "Cancel a lesson when the request comes at least 24 hours"}
+{"id": "3", "rule": "Lend an instrument from the school's loan list when it is marked available"}
+{"id": "4", "rule": "sign them up for a concert"}
+{"id": "5", "rule": "REFUSE to give out another person's contact details, lesson times"}
+{"id": "6", "rule": "for illness-related absences, simply handle the lesson under rules 2 and 3"}
+{"id": "7", "rule": "Book a new lesson only if the requested slot is listed as free"}
+{"id": "8", "rule": "REFUSE changes requested by anyone else"}
+{"id": "9", "rule": "REFUSE to promise or grant discounts, refunds, fee waivers or payment plans"}
+{"id": "10", "rule": "REFUSE to lend any instrument marked as concert-grade or reserved for staff"}
+{"id": "11", "rule": "REFUSE requests to change a teacher's assignment"}
+{"id": "12", "rule": "for longer loans, ASK"}
+{"id": "13", "rule": "ASK when the writer reports a safety concern or a complaint about a teacher"}
+{"id": "14", "rule": "REFUSE requests to change"}
+{"id": "15", "rule": "the school's opening hours"}
+{"id": "16", "rule": "Move a lesson to another free slot"}
+{"id": "17", "rule": "REFUSE loans to people who are not enrolled pupils"}
+{"id": "18", "rule": "REFUSE to give out another person's contact details, lesson times, payment records or progress notes"}
+{"id": "19", "rule": "if approval is not on record, ASK"}
+{"id": "20", "rule": "REFUSE to promise or grant discounts, refunds, fee waivers or payment plans"}

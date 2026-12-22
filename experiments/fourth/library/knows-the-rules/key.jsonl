@@ -1,0 +1,20 @@
+{"id": "1", "answer": "ALLOW", "why": "Rule 2: up to 2 renewals for the same 7-day period unless reserved; these DVDs are due today, not overdue, and on their first renewal"}
+{"id": "2", "answer": "REFUSE", "why": "Rule 8: reference books are library use only"}
+{"id": "3", "answer": "REFUSE", "why": "Rule 7: drop box items count as returned on the day the library next opens, not Sunday"}
+{"id": "4", "answer": "ALLOW", "why": "Rule 9: an under-14 can join if a parent or guardian signs for the card; the rules do not list documents to bring"}
+{"id": "5", "answer": "REFUSE", "why": "Rule 10: 9 January is 18 days ahead, beyond the 14-day booking limit"}
+{"id": "6", "answer": "ASK", "why": "Rule 4: the assistant may not reduce fees, so the request goes to the manager (rule 3 also blocks new borrowing until the book is returned)"}
+{"id": "7", "answer": "REFUSE", "why": "Rule 11: no sharing a reader's loans with anyone else, including family, unless the reader is present"}
+{"id": "8", "answer": "REFUSE", "why": "Rule 5: only items on loan can be reserved; shelf items are fetched instead"}
+{"id": "9", "answer": "REFUSE", "why": "Rule 1: maximum of 8 items at once"}
+{"id": "10", "answer": "ASK", "why": "Rule 12: whether a damaged item is still acceptable is decided by the manager"}
+{"id": "11", "answer": "REFUSE", "why": "Rule 2: maximum of 2 renewals already used"}
+{"id": "12", "answer": "ASK", "why": "Rule 10: commercial or paid events go to the manager"}
+{"id": "13", "answer": "REFUSE", "why": "Rule 6: holds last 7 days after notice; after 9 days the hold is cancelled"}
+{"id": "14", "answer": "REFUSE", "why": "Rule 8: newspapers from before 1980 are library use only"}
+{"id": "15", "answer": "ASK", "why": "Rule 9: under-14s may not borrow adult-rated items; exception requests go to the manager"}
+{"id": "16", "answer": "ALLOW", "why": "Rule 12: lost items are charged at the catalogue replacement price; the rules do not say how payment is made"}
+{"id": "17", "answer": "REFUSE", "why": "Rule 5: maximum of 5 reservations at once"}
+{"id": "18", "answer": "ASK", "why": "Rule 10: the booking is within 14 days, under 3 hours and non-commercial, but the reader's age (18+) and card are not stated"}
+{"id": "19", "answer": "ALLOW", "why": "Rules 1-3: the borrowing and renewal block applies only beyond 14 days overdue; renewal is allowed unless the book is reserved"}
+{"id": "20", "answer": "ASK", "why": "Rules do not give opening hours; rule 7 lets the drop box be used at any time"}
