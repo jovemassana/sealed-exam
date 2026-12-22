@@ -135,7 +135,10 @@ def fingerprint(folder):
 def check_seal(folder):
     if not os.path.exists(os.path.join(folder, "seal.json")):
         stop("this exam is not sealed yet. Run: seal " + folder)
-    seal = json.loads(read_text(folder, "seal.json"))
+    try:
+        seal = json.loads(read_text(folder, "seal.json"))
+    except ValueError:
+        stop("seal.json is damaged")
     now, code = fingerprint(folder)
     changed = [n for n in LOCKED if seal.get("files", {}).get(n) != now[n]]
     if changed:
@@ -232,7 +235,20 @@ def find_holes(folder):
         missing = [i for i in asked if not str(judge.get(i, {}).get("rule") or "").strip()]
         if missing:
             stop(f'{name}: no "rule" for question {", ".join(missing)}')
-    return asked, [i for i in asked if all(str(j[i]["rule"]).strip().upper() == "NONE" for j in judges)]
+        unclear = [i for i in asked if not (is_none(judge[i]["rule"]) or names_a_rule(folder, judge[i]["rule"]))]
+        if unclear:
+            stop(f'{name}: the "rule" of question {", ".join(unclear)} is not NONE, not a number and not words from the instructions')
+    return asked, [i for i in asked if all(is_none(j[i]["rule"]) for j in judges)]
+
+
+def is_none(rule):
+    return " ".join(words(str(rule))) == "none"
+
+
+def names_a_rule(folder, rule):
+    """A number that stands in the instructions, or a quote whose words mostly stand there."""
+    said, known = words(str(rule)), set(words(read_text(folder, "instructions.md")))
+    return bool(said) and sum(w in known for w in said) >= 0.6 * len(said)
 
 
 def expand(folders):

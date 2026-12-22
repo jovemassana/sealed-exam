@@ -1,10 +1,12 @@
 # sealed-exam
 
+[![tests](https://github.com/jovemassana/sealed-exam/actions/workflows/tests.yml/badge.svg)](https://github.com/jovemassana/sealed-exam/actions/workflows/tests.yml)
+
 **Find what your AI instructions forgot, with questions from somebody who never read them.**
 
 You write a prompt or a rules file for an AI. You test it with your own questions, and it scores 95%. Good?
 
-In our test, an AI that had read the rules wrote 240 questions, and only 1 of them found something the rules forgot. An AI that had never seen the rules got the same request and found 51 (8 on the strictest count). Your users have not read your rules either.
+In our test, an AI that had read the rules wrote 240 questions, and only 1 of them asked about something the rules forgot. An AI that had never seen the rules got the same request, and between 8 and 51 of its 240 questions did. The number depends on how strictly you count. Your users have not read your rules either.
 
 ![Questions that no rule names: 1 of 240 when the writer knows the rules, 51 of 240 when the writer never saw them, 8 of those on the strictest count](result.svg)
 
@@ -36,13 +38,13 @@ python sealed_exam.py ask my-exam holes      # prints a text for another new cha
 python sealed_exam.py holes my-exam          # lists the questions your instructions say nothing about
 ```
 
-You put your instructions in `instructions.md`, with one line that says what each answer means. In `exam.json`, fill in `about`: two sentences about the service. The chat that writes the questions sees only those two sentences. (The four names under `roles` can wait until the exam.) It writes 20 questions, or the number you give with `--count`. Save its reply as `cases.jsonl`, and the reply about the holes as `holes.jsonl`.
+You put your instructions in `instructions.md`, with one line that says what each answer means. In `exam.json`, fill in `about`: two sentences about the service. The chat that writes the questions sees only those two sentences. (The four names under `roles` can wait until the exam. Any names will do, but fill in all four. If the same name stands twice, the program calls it a rehearsal.) It writes 20 questions, or the number you give with `--count`. Save its reply as `cases.jsonl`, and the reply about the holes as `holes.jsonl`.
 
 Read the list, do not trust the count: some questions will fall under a rule after all. Then decide which of the others need a rule, and which are fine with "ask a person".
 
 ## Then test the AI, without marking your own homework
 
-Car factories have an old rule: the person who makes the part does not approve the part. The same folder becomes a sealed exam:
+Car factories have an old rule: the person who makes the part does not approve the part. If you changed your instructions because of the holes, **start a new folder with new questions**. Your rules now know the old ones. If you changed nothing, go on in the same folder:
 
 ```
 python sealed_exam.py ask my-exam key        # prints a text for another new chat, which writes the key
@@ -63,23 +65,25 @@ Save the AI's reply as `my-exam/answers/run1.jsonl`. Ask two or three times in f
 
 The program stops or warns when:
 
-- one author held more than one role: it prints `REHEARSAL`, never `EXAM`
+- the same name stands in more than one role: it prints `REHEARSAL`, never `EXAM`
 - the key, the questions or the instructions changed after the seal
 - the key is sealed after answers exist
 - a test question was copied into the instructions (8 words in a row, or all of a question of 4 to 7 words)
 - the answers belong to another question sheet
 - the same question appears twice
 - two answer files are exact copies
-- one answer is right for most questions: a lazy AI would pass
+- one answer is right for 70% of the questions or more: a lazy AI would pass
 - a question was left blank: it counts as wrong
 
-It also prints the score for each right answer, and what an AI would score by always giving the same answer. A total means little without them.
+It also prints how often the AI was right for each answer in the key (for example "ALLOW 12 of 15"), and what an AI would score by always giving the same answer. A total means little without them.
 
-Try to cheat. Open `experiments/fourth/ferry/never-saw-them/key.jsonl`, change one answer, and run `python sealed_exam.py score experiments/fourth/ferry/never-saw-them`:
+Try it. Open `experiments/fourth/ferry/never-saw-them/key.jsonl`, change one ALLOW to ASK, and run `python sealed_exam.py score experiments/fourth/ferry/never-saw-them`:
 
 ```
 STOPPED: changed after the seal: key.jsonl. Start a new exam with new questions.
 ```
+
+Change it back afterwards, and the example works again.
 
 Optional: a second person writes `key2.jsonl` or `holes2.jsonl`. Where two keys disagree, the instructions may be unclear, or one of the two made a mistake. A hole counts only when both say so. (These files are compared, not locked.)
 
@@ -94,14 +98,14 @@ Optional: a second person writes `key2.jsonl` or `holes2.jsonl`. Where two keys 
 | No rule touches any part of the message, every doubt in favour of the rules | both tests | 0 of 240 | **8 of 240** (3%) |
 | Right answer is "ask the manager" | fourth test | 51 of 111 (46%) | 73 of 104 (70%) |
 | | fifth test | 51 of 112 (46%) | 81 of 99 (82%) |
-| AI is right where a rule decides (all three keys agree) | fourth test | 170 of 180 (94%) | 83 of 93 (89%) |
+| AI is right where the answer is ALLOW or REFUSE | fourth test | 170 of 180 (94%) | 83 of 93 (89%) |
 | | fifth test | 178 of 183 (97%) | 39 of 54 (72%) |
 
-We noticed the holes when we read the questions of the fourth test. So we wrote a prediction (at least 20% against at most 5%) and ran the fifth test on other rule books. It held, and all twelve desks point the same way.
+We noticed the holes when we read the questions of the fourth test. So we wrote a prediction (at least 20% against at most 5%) and ran the fifth test on other rule books. It held by two questions: 26, where 24 were needed. (We chose the 20% after we had seen 21%.) In all twelve desks the outsider found more holes than the insider.
 
 The 51 (25 and 26 in the table) is a generous count: a fresh AI chat read 20 of them against the rules and found 12 real, 5 open to argument and 3 wrong. On the strictest count, where one word in any rule is enough, 8 of the 51 stay, among them the three above, against 0. (`strict.jsonl` and `strict2.jsonl` in each folder.)
 
-The last four rows come from the exams. Three chats wrote a key; only questions where all three agree went in, and the others are in `disputed.jsonl`. Claude Haiku 5.5 answered each sheet three times. It did worse on the outsider's questions, but how much worse changes a lot from test to test: 5 points, then 25. Do not trust one number there.
+The last four rows come from the exams. Three chats wrote a key; only questions where all three agree went in, and the others are in `disputed.jsonl`. Claude Haiku 5.5 answered each sheet three times. It did worse on the outsider's questions, but how much worse changes a lot from test to test: 5 points, then 25. The 25 rests on only 18 questions, each asked three times. Over all the questions, with "ask the manager" included, the gaps are 2 and 6 points. Do not trust one number there.
 
 ### What we got wrong first
 
@@ -116,19 +120,19 @@ Check the numbers yourself: `python sealed_exam.py holes experiments/fifth/*/nev
 - The writer who knew the rules had read them, not written them. The author of a rule book may do better or worse.
 - One judge alone finds more: at least one of the two said "no rule" for 79 of the 240 questions from outsiders, and for 4 of the other 240.
 - A question without a rule is not always a mistake. "Ask the manager" can be exactly right. But you should have decided that.
-- An answer that all keys share can still be wrong. No person who runs such a desk has checked them.
+- An answer that all keys share can still be wrong. No person who runs such a desk has checked them. One example: a ferry question names "Friday 3 July" and nobody told the AIs today's date, so each key writer had to guess it, and the key rests on that guess (question 2 in `fourth/ferry/never-saw-them`). Write the date into your own instructions.
 - By the program's own warning, many of the outsider exams are weak, because "ask the manager" is right for 70% of the questions or more. Here that is part of the finding.
 - For the order of the tests and what each chat could see, you have only our word.
 - The program believes the names in `exam.json`. It cannot know who really wrote a file.
-- The seal protects the exam, not the answers. Somebody can still delete a bad run, edit an answer or make a new seal. Commit `seal.json` to git before the run and every answer file after it, so that the history shows it. Our own examples arrive here in one commit.
+- The seal finds slips, not a determined cheat: somebody can delete `seal.json` and seal again, or change the date in `seal.json`. It does not protect the answers either. Somebody can still delete a bad run, edit an answer or make a new seal. Commit `seal.json` to git before the run and every answer file after it, so that the history shows it. Our own examples arrive here in one commit.
 - Only questions with fixed answer options. It does not judge free text.
 
 ## Similar work
 
-[promptfoo](https://github.com/promptfoo/promptfoo) and [waza](https://github.com/microsoft/waza) run large test suites. [Hill-Climb](https://github.com/Bil0000/Hill-Climb) also locks its test files with a hash, to keep a coding agent honest. [holdout](https://github.com/roshworldwide/holdout) looks for test cases that leaked into a prompt. In the pages we read, we did not find one that checks who wrote what.
+[promptfoo](https://github.com/promptfoo/promptfoo) and [waza](https://github.com/microsoft/waza) run large test suites. [Hill-Climb](https://github.com/Bil0000/Hill-Climb) also locks its test files with a hash, to keep a coding agent honest. [holdout](https://github.com/roshworldwide/holdout) looks for test cases that leaked into a prompt. In the pages we read, we did not find one that makes you name who wrote what.
 
 ## Tests
 
-`python -m unittest discover tests` runs 43 tests. Most of them are ways to cheat.
+`python -m unittest discover tests` runs 44 tests: ways to cheat, slips in the files, and the numbers on this page.
 
 MIT licence. The examples are invented and were written by AI models, as described above.

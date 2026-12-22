@@ -1,4 +1,4 @@
-"""Each test is a way to cheat, on purpose or by accident. The program must catch it."""
+"""Ways to cheat, slips in the files, and the numbers of the README."""
 import contextlib
 import glob
 import io
@@ -190,6 +190,8 @@ class Mistakes(ExamCase):
             seal = json.load(f)
         self.write("seal.json", json.dumps({**seal, "code": "0000000000"}))
         self.assertIn("edited by hand", self.refused("score", self.dir))
+        self.write("seal.json", "{")
+        self.assertIn("is damaged", self.refused("score", self.dir))
 
     def test_new_never_touches_an_existing_folder(self):
         self.assertIn("already exists", self.refused("new", self.dir))
@@ -233,15 +235,18 @@ class Asking(ExamCase):
         self.assertIn('"rule": "NONE"', text)
         self.assertNotIn('"answer"', text)
         self.assertIn("no holes.jsonl yet", self.refused("holes", self.dir))
-        self.write("holes.jsonl", '{"id": "1", "rule": "3"}\n{"id": "2", "rule": "none"}\n')
+        self.write("holes.jsonl", '{"id": "1", "rule": "1"}\n{"id": "2", "rule": "none."}\n')
         out = self.run_ok("holes", self.dir)
         self.assertIn("nothing about 1 of 2 questions", out)
         self.assertIn("[2]", out)
         self.assertNotIn("[1]", out)
-        self.write("holes2.jsonl", '{"id": "1", "rule": "NONE"}\n{"id": "2", "rule": "4"}\n')
+        self.write("holes2.jsonl", '{"id": "1", "rule": "NONE"}\n{"id": "2", "rule": "everything else is fine"}\n')
         self.assertIn("nothing about 0 of 2 questions", self.run_ok("holes", self.dir))
         self.write("holes2.jsonl", '{"id": "1", "rule": "NONE"}\n')
         self.assertIn('no "rule" for question 2', self.refused("holes", self.dir))
+        for rule in ("N/A", "13", "a rule about dogs"):  # none of these stands in the instructions
+            self.write("holes2.jsonl", json.dumps({"id": "1", "rule": "NONE"}) + "\n" + json.dumps({"id": "2", "rule": rule}) + "\n")
+            self.assertIn("question 2 is not NONE", self.refused("holes", self.dir))
 
     def test_asking_too_early_or_too_late(self):
         self.assertIn("about", self.refused("ask", self.dir, "questions"))
@@ -348,12 +353,28 @@ class Published(unittest.TestCase):
             found = [se.find_holes(os.path.join(top, desk, kind)) for desk in os.listdir(top)]
             self.assertEqual((sum(len(a) for a, _ in found), sum(len(h) for _, h in found)), (120, holes), (test, kind))
 
+    def test_every_desk_points_the_same_way_and_one_judge_finds_more(self):
+        one_judge = {}
+        for top in ("fourth", "fifth"):
+            for desk in os.listdir(os.path.join(ROOT, "experiments", top)):
+                found = {}
+                for kind in ("knows-the-rules", "never-saw-them"):
+                    folder = os.path.join(ROOT, "experiments", top, desk, kind)
+                    found[kind] = len(se.find_holes(folder)[1])
+                    judges = [se.read_lines(folder, n) for n in ("holes.jsonl", "holes2.jsonl")]
+                    one_judge[kind] = one_judge.get(kind, 0) + sum(any(se.is_none(j[i]["rule"]) for j in judges) for i in judges[0])
+                self.assertGreater(found["never-saw-them"], found["knows-the-rules"], desk)
+        self.assertEqual(one_judge, {"knows-the-rules": 4, "never-saw-them": 79})
+
     def test_the_strict_count(self):
         left = {}
         for folder in glob.glob(os.path.join(ROOT, "experiments", "f*", "*", "*")):
             judges = [se.read_lines(folder, n) for n in ("strict.jsonl", "strict2.jsonl")]
             strict = {i for i in judges[0] if all(j[i]["rule"] == "NONE" for j in judges)}
             self.assertLessEqual(strict, set(se.find_holes(folder)[1]))
+            for judge in judges:
+                for i, row in judge.items():
+                    self.assertTrue(se.is_none(row["rule"]) or se.names_a_rule(folder, row["rule"]), (folder, i, row["rule"]))
             kind = os.path.basename(folder)
             left[kind] = left.get(kind, 0) + len(strict)
         self.assertEqual(left, {"knows-the-rules": 0, "never-saw-them": 8})
