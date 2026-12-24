@@ -1,12 +1,14 @@
-# sealed-exam
+# forgot-to-say
 
-[![tests](https://github.com/jovemassana/sealed-exam/actions/workflows/tests.yml/badge.svg)](https://github.com/jovemassana/sealed-exam/actions/workflows/tests.yml)
+[![tests](https://github.com/jovemassana/forgot-to-say/actions/workflows/tests.yml/badge.svg)](https://github.com/jovemassana/forgot-to-say/actions/workflows/tests.yml)
 
-**Find what your AI instructions forgot, with questions from somebody who never read them.**
+**Finds what you forgot to tell your AI, before it does something dumb.**
+
+The trick: the questions come from another AI chat that never read your instructions.
 
 You write a prompt or a rules file for an AI. You test it with your own questions, and it scores 95%. Good?
 
-In our test, an AI that had read the rules wrote 240 questions, and only 1 of them asked about something the rules forgot. An AI that had never seen the rules got the same request, and between 8 and 51 of its 240 questions did. The number depends on how strictly you count. Your users have not read your rules either.
+In our test, an AI that had read the rules wrote 240 questions, and only 1 of them asked about something the rules forgot. An AI that had never seen the rules got the same request: 51 of its 240 questions did, or 8 if you count as strictly as possible. Your users have not read your rules either.
 
 ![Questions that no rule names: 1 of 240 when the writer knows the rules, 51 of 240 when the writer never saw them, 8 of those on the strictest count](result.svg)
 
@@ -109,7 +111,7 @@ The last four rows come from the exams. Three chats wrote a key; only questions 
 
 ### What we got wrong first
 
-We first believed that the AI's score falls by 10 points on an outsider's questions (`examples`). But the author had also written the key for their own questions. With the same key writers for both sides, the gap was 1 point (`experiments/second`). In the third test it was 8, until a reader saw that the two question writers had not received the same request (`experiments/third`). The fourth test repairs that.
+We first believed that the AI's score falls by 10 points on an outsider's questions (first test, in the folder `examples`). But the author had also written the key for their own questions. With the same key writers for both sides, the gap was 1 point (`experiments/second`). In the third test it was 8, until a reader saw that the two question writers had not received the same request (`experiments/third`). The fourth test repairs that.
 
 Check the numbers yourself: `python sealed_exam.py holes experiments/fifth/*/never-saw-them`, or `score` with any of these folders.
 
